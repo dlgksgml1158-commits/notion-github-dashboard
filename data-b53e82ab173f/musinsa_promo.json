@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-11-30T10:52:47.798548+00:00",
+  "updatedAt": "2026-11-30T23:51:30.084331+00:00",
   "items": [
     {
       "section": "48시간 특가",
@@ -149,15 +149,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "아디다스",
-      "name": "몬트리올 - 블랙:카키 / IH9120",
-      "discountRate": 70,
-      "finalPrice": 43990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251217/5835213/5835213_17660299789318_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5835213"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "트릴리온",
       "name": "더블 니 카펜터 와이드 코튼 팬츠_3color",
       "discountRate": 75,
@@ -205,8 +196,8 @@
       "section": "48시간 특가",
       "brand": "아디다스",
       "name": "테렉스 프리하이커 LT 슬립온 - 나이트그레이:블랙:실버메탈릭 / KH5329",
-      "discountRate": 25,
-      "finalPrice": 88990,
+      "discountRate": 20,
+      "finalPrice": 94990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261012/7488785/7488785_17917801440368_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7488785"
     },
@@ -290,15 +281,6 @@
       "finalPrice": 20490,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7604194/7604194_17927370215195_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7604194"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "테이크이지",
-      "name": "코튼 커브드 제이 팬츠 (블랙)",
-      "discountRate": 66,
-      "finalPrice": 19900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250916/5467017/5467017_17637097770224_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5467017"
     },
     {
       "section": "48시간 특가",
@@ -455,15 +437,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "푸마",
-      "name": "터프 테라 - 알파인스노우:데저트더스트 / 402176-02",
-      "discountRate": 67,
-      "finalPrice": 22990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241021/4537660/4537660_17907335055982_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4537660"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "언더아머",
       "name": "UA 코어 PTH 슬라이드 3021286-001",
       "discountRate": 55,
@@ -569,15 +542,6 @@
       "finalPrice": 39900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20251010/5575391/5575391_17600808846302_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5575391"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "코드그라피",
-      "name": "(우먼) 더플 숏 코트-다크 네이비",
-      "discountRate": 85,
-      "finalPrice": 37040,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251224/5853646/5853646_17703465067801_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5853646"
     },
     {
       "section": "48시간 특가",
@@ -779,15 +743,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "디미트리블랙",
-      "name": "와이드 카펜터 코튼 팬츠_올리브",
-      "discountRate": 21,
-      "finalPrice": 29900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250207/4768139/4768139_17395076275097_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4768139"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "레테르코모",
       "name": "로우 울 라운드 니트 오버 가디건 블랙",
       "discountRate": 57,
@@ -860,15 +815,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "아디다스",
-      "name": "슈퍼스타 II - 블랙:크림화이트 / KI6935",
-      "discountRate": 65,
-      "finalPrice": 51990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251223/5848879/5848879_17694818079001_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5848879"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "토피",
       "name": "미니멀 래글런 롱 슬리브 (BLACK)",
       "discountRate": 30,
@@ -902,6 +848,60 @@
       "finalPrice": 142990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260827/7183780/7183780_17945468887938_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7183780"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "아디다스",
+      "name": "SL 72 프로 - 블랙:크림화이트:카본 / KK3073",
+      "discountRate": 33,
+      "finalPrice": 99090,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260908/7273325/7273325_17899846428437_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7273325"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "무신사 스탠다드",
+      "name": "소프트 레더 독일군 스니커즈 [블랙]",
+      "discountRate": 25,
+      "finalPrice": 66990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7146982/7146982_17932371811270_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7146982"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "수아레 우먼",
+      "name": "캐시10 울90 소피 스카프 - 12 COLOR",
+      "discountRate": 62,
+      "finalPrice": 17320,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260119/5907144/5907144_17687883751065_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5907144"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "시그니처",
+      "name": "트위스트 커브드 코튼 팬츠[브라운]",
+      "discountRate": 47,
+      "finalPrice": 27990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250812/5313499/5313499_17872916471005_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5313499"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "웬즈데이오아시스",
+      "name": "올웨이즈 워셔블 헨리넥 니트_8COLOR",
+      "discountRate": 42,
+      "finalPrice": 40020,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20230818/3476073/3476073_17691332323880_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3476073"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "디미트리블랙",
+      "name": "울 100% SORONA® 퀼티드 피코트_2 COLOR",
+      "discountRate": 30,
+      "finalPrice": 103900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261011/7487037/7487037_17948998852343_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7487037"
     },
     {
       "section": "무진장 시그니처특가",
@@ -1806,209 +1806,20 @@
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
-      "name": "테일러드 정핏 울자켓_MIWJKGT1PB",
-      "discountRate": 20,
-      "finalPrice": 79920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250806/5297137/5297137_17878079484084_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5297137"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "절개 워싱 부츠컷 데님_MIWTJG996J",
-      "discountRate": 25,
-      "finalPrice": 44920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967400/6967400_17884176569530_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6967400"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "핸드메이드 롱코트_MIWJHGV1PB",
-      "discountRate": 20,
-      "finalPrice": 159200,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20250909/5427560/detail_5427560_17634219527816_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5427560"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "핏업데님 와이드_MIWTJG950J/60J/GV50J/60J",
-      "discountRate": 25,
-      "finalPrice": 37410,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250812/5312177/5312177_17918732621878_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5312177"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "레이어드용 반팔 니트_MIWKAG946T",
-      "discountRate": 29,
-      "finalPrice": 28410,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967432/6967432_17888538881682_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6967432"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "플리스 세미와이드 팬츠_MIWTCGV42G",
-      "discountRate": 20,
-      "finalPrice": 47920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260914/7319996/7319996_17957609682048_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7319996"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "[기모ver 추가] 부츠컷 밴딩 팬츠_MIWTMG940A MIWTMGV4QA",
-      "discountRate": 25,
-      "finalPrice": 37320,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260724/6914754/6914754_17906538339999_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6914754"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "[기모ver 추가] 폴디드 밴딩 셔링 스커트_MIWWMG916C MIWWMGV1QC",
-      "discountRate": 20,
-      "finalPrice": 47920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260714/6837145/6837145_17939500942375_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6837145"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "나폴레옹 후드집업_MIWJMG989C",
-      "discountRate": 20,
-      "finalPrice": 63920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967423/6967423_17872700257786_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6967423"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "스트랩 빅 숄더백_MIABCG706B MIABCG96QB",
-      "discountRate": 23,
-      "finalPrice": 38180,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260625/6728356/6728356_17939438415531_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6728356"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "뷔스티에 레이어드 니트_MIWKAGV11T",
-      "discountRate": 20,
-      "finalPrice": 47920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261001/7436978/7436978_17908359930859_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7436978"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "하이넥 점퍼_MIWJJG92QC",
-      "discountRate": 45,
-      "finalPrice": 70320,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260120/5913939/5913939_17890059493642_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5913939"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "울블렌디드 테일러드 롱코트_MIWJHGV0PB",
-      "discountRate": 20,
-      "finalPrice": 103200,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20250909/5427566/detail_5427566_17635182078142_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5427566"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "울블렌디드 더블 하프코트_MIWJHGV12B",
-      "discountRate": 20,
-      "finalPrice": 103200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260922/7391474/7391474_17908357560864_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7391474"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "롱다운_MIWJDGC0PG",
-      "discountRate": 20,
-      "finalPrice": 159200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251014/5585619/5585619_17949756776177_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5585619"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "보트넥 루즈핏 니트_MIWKAG926T",
-      "discountRate": 25,
-      "finalPrice": 37310,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260729/6949627/6949627_17919382713052_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6949627"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "라운드넥 슬림핏 자켓_MIWJKG91QB",
-      "discountRate": 20,
-      "finalPrice": 79920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260316/6136028/6136028_17890916843954_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6136028"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "원숄더 레이어드 버튼 니트_MIWKAGT03T",
-      "discountRate": 47,
-      "finalPrice": 31920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260729/6949618/6949618_17853079559616_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6949618"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "버튼 디테일 숏 팬츠_MIWTHG911G",
+      "name": "[기모ver 추가] 벨티드 H라인 맥시 스커트_MIWWHGT14B MIWWHGV1QB",
       "discountRate": 20,
       "finalPrice": 39920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260729/6949566/6949566_17890874701963_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6949566"
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20260724/6914748/detail_6914748_17949763369759_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6914748"
     },
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
-      "name": "소프트 라운드넥자켓_MIWJKGT2PG",
-      "discountRate": 34,
-      "finalPrice": 66320,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250805/5293373/5293373_17890879800055_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5293373"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "버튼업 언발숄더 니트_MIWKAGV20T",
+      "name": "캐주얼 경량패딩_MIWJPGV01C",
       "discountRate": 20,
-      "finalPrice": 39920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250919/5496576/5496576_17669802513445_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5496576"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "[기모ver 추가] 핏업데님 릴렉스 부츠컷_MIWTJG936J MIWTJG946J MIWTJGV1QJ MIWTJGV2QJ",
-      "discountRate": 24,
-      "finalPrice": 37910,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6322090/6322090_17877313723222_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6322090"
-    },
-    {
-      "section": "오늘은 무배당발데이",
-      "brand": "미쏘",
-      "name": "버튼업 레이어드 긴팔 티셔츠_MIWLWGT11A",
-      "discountRate": 30,
-      "finalPrice": 21020,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260914/7320000/7320000_17908375155583_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7320000"
+      "finalPrice": 79920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260826/7165132/7165132_17908383895505_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7165132"
     },
     {
       "section": "오늘은 무배당발데이",
@@ -2022,6 +1833,51 @@
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
+      "name": "로우라이즈 워싱 부츠컷 데님_MIWTJG536J MIWTJG91QJ MIWTJGT1QJ",
+      "discountRate": 20,
+      "finalPrice": 47920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260514/6479370/6479370_17908375636946_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6479370"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "울블렌디드 하프코트_MIWJHGV3PG",
+      "discountRate": 20,
+      "finalPrice": 79920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250909/5427562/5427562_17897166481117_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5427562"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "울블렌디드 반더블 스탠카라 숏코트_MIWJHGV32B",
+      "discountRate": 20,
+      "finalPrice": 103200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260922/7391476/7391476_17908387424211_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7391476"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "울블렌디드 더블 하프코트_MIWJHGV12B",
+      "discountRate": 20,
+      "finalPrice": 103200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260922/7391474/7391474_17908357560864_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7391474"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "[기모ver 추가] 포켓 밴딩 롱스커트 RE WHG42SS_MIWWMG91QA MIWWMH11QA",
+      "discountRate": 30,
+      "finalPrice": 35120,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260728/6938879/6938879_17937671365026_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6938879"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
       "name": "후드 MA1 RE JJG347C_MIWJJG91QC",
       "discountRate": 36,
       "finalPrice": 63920,
@@ -2031,29 +1887,119 @@
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
-      "name": "테일러드자켓_MIWJLGT01G",
+      "name": "[기모ver 추가] 커브드 밴딩 팬츠_MIWTMG80QC/MIWTMG92QA/MIWTMGV2QA",
+      "discountRate": 20,
+      "finalPrice": 39920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260224/6047357/6047357_17939499797429_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6047357"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "뷔스티에 레이어드 니트_MIWKAGV11T",
+      "discountRate": 20,
+      "finalPrice": 47920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261001/7436978/7436978_17908359930859_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7436978"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "미니 스커트 팬츠_MIWWHGT11G MIWWHH11QG",
+      "discountRate": 20,
+      "finalPrice": 39920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260812/7054692/7054692_17939505655835_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7054692"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "테일러드 세미 오버핏 자켓_MIWJKGT0PG",
+      "discountRate": 36,
+      "finalPrice": 50820,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250806/5297136/5297136_17890060236444_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5297136"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "레이어드용 반팔 니트_MIWKAG946T",
+      "discountRate": 29,
+      "finalPrice": 28320,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6967432/6967432_17888538881682_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6967432"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "스탠카라 집업자켓_MIWJLGT0PB",
+      "discountRate": 24,
+      "finalPrice": 75910,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260724/6914760/6914760_17918733990289_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6914760"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "라운드넥 슬림핏 자켓_MIWJKG91QB",
+      "discountRate": 20,
+      "finalPrice": 79920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260316/6136028/6136028_17890916843954_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6136028"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "라운드넥 울트위드자켓_MIWJKGT3PB",
+      "discountRate": 39,
+      "finalPrice": 60910,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250806/5297134/5297134_17918720230468_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5297134"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "페이크레더 버클 점퍼 RE JLG33SS_MIWJLG92QC",
       "discountRate": 44,
       "finalPrice": 71920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260908/7273150/7273150_17918735362658_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7273150"
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260820/7116411/7116411_17895335604837_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7116411"
     },
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
-      "name": "테일러드 벨티드 오버핏 울혼방 롱코트_MIWJHH132G",
+      "name": "핏업데님 와이드_MIWTJG950J/60J/GV50J/60J",
       "discountRate": 25,
-      "finalPrice": 118750,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261008/7477207/7477207_17914417424582_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7477207"
+      "finalPrice": 37410,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250812/5312177/5312177_17918732621878_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5312177"
     },
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
-      "name": "셔츠 레이어드 가디건_MIWCKG90QT",
-      "discountRate": 25,
-      "finalPrice": 44920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5920288/5920288_17860834937426_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5920288"
+      "name": "롱다운_MIWJDGC0PG",
+      "discountRate": 20,
+      "finalPrice": 159200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251014/5585619/5585619_17949756776177_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5585619"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "핸드메이드 롱코트_MIWJHGV1PB",
+      "discountRate": 20,
+      "finalPrice": 159200,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20250909/5427560/detail_5427560_17634219527816_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5427560"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "V넥 변형 자켓_MIWJKG90QC",
+      "discountRate": 20,
+      "finalPrice": 79920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260213/6026203/6026203_17877169570997_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6026203"
     },
     {
       "section": "오늘은 무배당발데이",
@@ -2067,6 +2013,24 @@
     {
       "section": "오늘은 무배당발데이",
       "brand": "미쏘",
+      "name": "테일러드 정핏 울자켓_MIWJKGT1PB",
+      "discountRate": 34,
+      "finalPrice": 66410,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250806/5297137/5297137_17878079484084_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5297137"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "버튼업 레이어드 긴팔 티셔츠_MIWLWGT11A",
+      "discountRate": 30,
+      "finalPrice": 21020,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260914/7320000/7320000_17908375155583_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7320000"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
       "name": "바이커 자켓_MIWJLG90QG",
       "discountRate": 25,
       "finalPrice": 96700,
@@ -2074,22 +2038,49 @@
       "productUrl": "https://www.musinsa.com/products/5897287"
     },
     {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "오버사이즈 스웨트셔츠 [블랙]",
-      "discountRate": 10,
-      "finalPrice": 35890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260622/6710476/6710476_17852887609904_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6710476"
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "패턴 패딩_MIWJPGV12G",
+      "discountRate": 25,
+      "finalPrice": 74920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260918/7365814/7365814_17937639164400_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7365814"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "폴딩 롱 부츠_MIAXAGT01B MIAXAH10QB",
+      "discountRate": 20,
+      "finalPrice": 55920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261008/7477230/7477230_17914258205293_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7477230"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "보트넥 루즈핏 니트_MIWKAG926T",
+      "discountRate": 25,
+      "finalPrice": 37200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260729/6949627/6949627_17919382713052_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6949627"
+    },
+    {
+      "section": "오늘은 무배당발데이",
+      "brand": "미쏘",
+      "name": "버튼업 언발숄더 니트_MIWKAGV20T",
+      "discountRate": 20,
+      "finalPrice": 39920,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250919/5496576/5496576_17669802513445_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5496576"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "와이드 데님 팬츠 [워시드 블랙]",
-      "discountRate": 20,
-      "finalPrice": 39890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20201028/1666444/1666444_17623227820940_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1666444"
+      "name": "[이도현 PICK] [알레산드로 푼제티] 아비스 카고 팬츠 [블랙]",
+      "discountRate": 30,
+      "finalPrice": 76990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7049132/7049132_17919413090960_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7049132"
     },
     {
       "section": "오늘은 무탠다드데이",
@@ -2103,182 +2094,137 @@
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "[쿨탠다드] 에어웨이트 심리스 드로즈 5팩",
-      "discountRate": 37,
-      "finalPrice": 24990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240822/4356825/4356825_17320836044769_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4356825"
+      "name": "헤비웨이트 속기모 세미 와이드 히든 밴딩 슬랙스 [반다이크 브라운]",
+      "discountRate": 35,
+      "finalPrice": 38890,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260604/6610401/6610401_17907546991942_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6610401"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "레귤러 핏 데님 팬츠 [블랙]",
-      "discountRate": 44,
-      "finalPrice": 27990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20211214/2268294/2268294_17623224322646_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2268294"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "뉴 와이드 히든 밴딩 슬랙스 [반다이크 브라운]",
-      "discountRate": 10,
-      "finalPrice": 44890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260622/6706937/6706937_17889402767985_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6706937"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "릴렉스드 크루 넥 긴소매 티셔츠 [화이트]",
-      "discountRate": 29,
-      "finalPrice": 18290,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250206/4765951/4765951_17957697101764_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4765951"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "[시티 레저] 더블 포켓 후디드 라이트 다운 재킷 [웜 그레이]",
-      "discountRate": 15,
-      "finalPrice": 135890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260723/6908822/6908822_17901481241540_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6908822"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "속기모 벨티드 유틸리티 팬츠 [그레이]",
-      "discountRate": 10,
-      "finalPrice": 62890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7044550/7044550_17907471327689_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7044550"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "휩코드 커브드 히든 밴딩 슬랙스 [블랙]",
-      "discountRate": 40,
-      "finalPrice": 35890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260612/6659259/6659259_17865142067727_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6659259"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "코듀라 웨이스트 백 [블랙]",
-      "discountRate": 27,
-      "finalPrice": 17390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20190122/937529/937529_17138401529089_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/937529"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "[힛탠다드] 모크 넥 긴소매 티셔츠 [블랙]",
-      "discountRate": 5,
-      "finalPrice": 24590,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240813/4326409/4326409_17611236025090_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4326409"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "폴라 플리스 스냅 풀오버 [오트밀]",
-      "discountRate": 15,
-      "finalPrice": 42390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260624/6727210/6727210_17877215467258_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6727210"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "라이트웨이트 크루 삭스 7팩 [화이트]",
-      "discountRate": 30,
-      "finalPrice": 13990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20190322/991339/991339_17138316859815_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/991339"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "[이도현 PICK] 폴라 플리스 스냅 풀오버 [미디엄 그레이]",
-      "discountRate": 5,
-      "finalPrice": 47390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260624/6727208/6727208_17919372438732_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6727208"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "울 블렌드 오버사이즈 머프 발마칸 코트 [블랙]",
-      "discountRate": 31,
-      "finalPrice": 109990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240620/4209266/4209266_17657748481924_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4209266"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "TR 미니멀 크로스 백 [블랙]",
-      "discountRate": 27,
-      "finalPrice": 29090,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241223/4677936/4677936_17423732269123_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4677936"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "[플러스] 스트레이트 울 슬랙스 [네이비]",
-      "discountRate": 15,
-      "finalPrice": 93390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260714/6840192/6840192_17884255116374_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6840192"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "쿼터 집 스웨트셔츠 [미디엄 그레이]",
-      "discountRate": 10,
-      "finalPrice": 44890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260622/6710486/6710486_17852156606728_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6710486"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "에센셜 폴라 플리스 하이넥 재킷 [블랙]",
-      "discountRate": 5,
-      "finalPrice": 47390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250625/5205745/5205745_17605095456634_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5205745"
-    },
-    {
-      "section": "오늘은 무탠다드데이",
-      "brand": "무신사 스탠다드",
-      "name": "릴렉스드 베이식 블레이저 [차콜 그레이]",
+      "name": "릴렉스드 베이식 블레이저 [미디엄 그레이]",
       "discountRate": 40,
       "finalPrice": 59890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20200821/1558671/1558671_17514475628467_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1558671"
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20200821/1558683/1558683_17514474604010_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1558683"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "[시티 레저] 와플 긴소매 티셔츠 [블랙]",
+      "name": "더블 니트 커브드 스웨트 팬츠 (4 colors)",
+      "discountRate": 30,
+      "finalPrice": 31990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260724/6917750/6917750_17853168250419_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6917750"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 후디드 라이트 다운 재킷 [문 블루]",
+      "discountRate": 10,
+      "finalPrice": 98890,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250527/5148065/5148065_17585243005812_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5148065"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "라이트웨이트 미들 삭스 7팩 [화이트]",
+      "discountRate": 30,
+      "finalPrice": 13990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20190712/1094748/1094748_17138345536257_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1094748"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 그리드 폴라 플리스 바라클라바 후디드 집업 [머드 그레이]",
+      "discountRate": 20,
+      "finalPrice": 55990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250812/5312105/5312105_17574076155602_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5312105"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "와이드 데님 팬츠 [워시드 블랙]",
+      "discountRate": 20,
+      "finalPrice": 39890,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20201028/1666444/1666444_17623227820940_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1666444"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "데일리 푸퍼 리버서블 플리스 숏 패딩 재킷 [블랙/크림]",
       "discountRate": 25,
-      "finalPrice": 22390,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260909/7288549/7288549_17907515576989_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7288549"
+      "finalPrice": 74990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20220708/2653637/2653637_16981913630018_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/2653637"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "헤비웨이트 속기모 세미 와이드 히든 밴딩 슬랙스 [블랙]",
+      "name": "와이드 코듀로이 팬츠 [브라운]",
+      "discountRate": 42,
+      "finalPrice": 28990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20191004/1176331/1176331_17319218799204_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1176331"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 스트럭처드 벨티드 카고 팬츠 [그레이쉬 베이지]",
+      "discountRate": 5,
+      "finalPrice": 104390,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260812/7060800/7060800_17901434497192_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7060800"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[이도현 PICK] [시티 레저] 속기모 와이드 벨티드 카고 팬츠 [더스티 크림]",
+      "discountRate": 25,
+      "finalPrice": 74990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260723/6906208/6906208_17919392260149_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6906208"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "스트레이트 히든 밴딩 슬랙스 [블랙]",
       "discountRate": 40,
-      "finalPrice": 35890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260604/6610402/6610402_17907546778690_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6610402"
+      "finalPrice": 29990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20220518/2568748/2568748_17518450114735_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/2568748"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 후디드 올라운드 패딩 재킷 [블랙]",
+      "discountRate": 30,
+      "finalPrice": 69990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260630/6752521/6752521_17889228521472_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6752521"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[빅토리아 울] 미니멀 리브드 크롭 니트 [멜란지 라이트 그레이]",
+      "discountRate": 30,
+      "finalPrice": 41990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260626/6736313/6736313_17871939676696_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6736313"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[쿨탠다드] 맨즈 드로즈 5팩",
+      "discountRate": 38,
+      "finalPrice": 30990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20231013/3624956/3624956_17134215812624_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3624956"
     },
     {
       "section": "오늘은 무탠다드데이",
@@ -2292,11 +2238,29 @@
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "데일리 푸퍼 패딩 베스트 [블랙]",
-      "discountRate": 20,
-      "finalPrice": 55990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240805/4297636/4297636_17649029228262_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4297636"
+      "name": "[시티 레저] 속기모 와이드 벨티드 카고 팬츠 [그레이]",
+      "discountRate": 25,
+      "finalPrice": 74990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260723/6906209/6906209_17901375337707_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6906209"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "기모 원 턱 와이드 라운지 스웨트 팬츠 [블랙]",
+      "discountRate": 14,
+      "finalPrice": 39390,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250625/5205804/5205804_17593104402647_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5205804"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 후디드 라이트 다운 재킷 [클라우디 블루]",
+      "discountRate": 10,
+      "finalPrice": 98890,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240822/4356796/4356796_17890958178016_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4356796"
     },
     {
       "section": "오늘은 무탠다드데이",
@@ -2310,38 +2274,74 @@
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "[시티 레저] CN 릴렉스드 블레이저 [블랙]",
-      "discountRate": 60,
-      "finalPrice": 39890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240620/4209362/4209362_17273430169384_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4209362"
+      "name": "기모 스웨트 팬츠 [블랙]",
+      "discountRate": 21,
+      "finalPrice": 29990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20200928/1629081/1629081_17028710085830_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1629081"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "헤비웨이트 오버사이즈 후디드 스웨트 집업 [미디엄 그레이]",
-      "discountRate": 37,
-      "finalPrice": 37990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20201012/1642916/1642916_17526404082761_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1642916"
+      "name": "14W 코듀로이 원 턱 와이드 밴딩 팬츠 [브라운]",
+      "discountRate": 43,
+      "finalPrice": 31990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240821/4352414/4352414_17302818445162_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4352414"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "[시티 레저] CN 루즈 핏 블레이저 [블랙]",
+      "name": "레귤러 긴소매 크롭 티셔츠 [미디엄 그레이]",
+      "discountRate": 10,
+      "finalPrice": 23290,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260528/6565990/6565990_17834905599564_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6565990"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] 그리드 폴라 플리스 바라클라바 후디드 집업 [스톤 화이트]",
+      "discountRate": 20,
+      "finalPrice": 55990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260423/6364512/6364512_17876252253165_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6364512"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "베이식 블레이저 [블랙]",
       "discountRate": 50,
       "finalPrice": 49990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240112/3790870/3790870_17101368224107_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/3790870"
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20190802/1108007/1108007_17896970765683_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1108007"
     },
     {
       "section": "오늘은 무탠다드데이",
       "brand": "무신사 스탠다드",
-      "name": "기모 원 턱 와이드 라운지 스웨트 팬츠 [미디엄 그레이]",
-      "discountRate": 48,
-      "finalPrice": 23790,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250625/5205805/5205805_17593104247326_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5205805"
+      "name": "와이드 코듀로이 팬츠 [크림]",
+      "discountRate": 27,
+      "finalPrice": 36390,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20191004/1176329/1176329_17533215983583_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1176329"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "라이트웨이트 미들 삭스 10팩 [화이트]",
+      "discountRate": 39,
+      "finalPrice": 16990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20210615/1996702/1996702_17138480997725_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1996702"
+    },
+    {
+      "section": "오늘은 무탠다드데이",
+      "brand": "무신사 스탠다드",
+      "name": "크루 삭스 7팩 [화이트]",
+      "discountRate": 35,
+      "finalPrice": 14990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20180330/746158/746158_17137916629211_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/746158"
     },
     {
       "section": "장바구니 많이 담긴 상품",
