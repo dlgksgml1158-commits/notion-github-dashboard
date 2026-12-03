@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T12:08:06.776872+00:00",
+  "updatedAt": "2026-12-03T15:29:22.342012+00:00",
   "items": [
     {
       "promotionId": 19056,
@@ -57,37 +57,10 @@
     },
     {
       "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 2회차 (12/18 11:00~12/20 11:00)",
+      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 브랜드데이 2회차 (12/19 00:00~12/20 23:59)",
       "status": "READY",
-      "from": "2026-12-18T02:00:00.000Z",
-      "to": "2026-12-20T02:00:00.000Z",
-      "minPercent": 15,
-      "recruitDeadline": "2026-12-15"
-    },
-    {
-      "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 일반세일",
-      "status": "READY",
-      "from": "2026-12-17T02:00:00.000Z",
-      "to": "2026-12-27T15:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 브랜드데이(전기간)",
-      "status": "READY",
-      "from": "2026-12-17T02:00:00.000Z",
-      "to": "2026-12-27T15:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 팝업 참여 브랜드(전기간)",
-      "status": "READY",
-      "from": "2026-12-14T15:00:00.000Z",
-      "to": "2026-12-27T15:00:00.000Z",
+      "from": "2026-12-18T15:00:00.000Z",
+      "to": "2026-12-20T15:00:00.000Z",
       "minPercent": null,
       "recruitDeadline": null
     },
@@ -97,15 +70,6 @@
       "status": "READY",
       "from": "2026-12-17T02:00:00.000Z",
       "to": "2026-12-18T15:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 브랜드데이 2회차 (12/19 00:00~12/20 23:59)",
-      "status": "READY",
-      "from": "2026-12-18T15:00:00.000Z",
-      "to": "2026-12-20T15:00:00.000Z",
       "minPercent": null,
       "recruitDeadline": null
     },
@@ -135,6 +99,42 @@
       "to": "2026-12-27T15:00:00.000Z",
       "minPercent": null,
       "recruitDeadline": null
+    },
+    {
+      "promotionId": 18955,
+      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 1회차 (12/17 11:00~12/18 11:00)",
+      "status": "READY",
+      "from": "2026-12-17T02:00:00.000Z",
+      "to": "2026-12-18T02:00:00.000Z",
+      "minPercent": 15,
+      "recruitDeadline": "2026-12-14"
+    },
+    {
+      "promotionId": 18955,
+      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 2회차 (12/18 11:00~12/20 11:00)",
+      "status": "READY",
+      "from": "2026-12-18T02:00:00.000Z",
+      "to": "2026-12-20T02:00:00.000Z",
+      "minPercent": 15,
+      "recruitDeadline": "2026-12-15"
+    },
+    {
+      "promotionId": 18955,
+      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 3회차 (12/20 11:00~12/22 11:00)",
+      "status": "READY",
+      "from": "2026-12-20T02:00:00.000Z",
+      "to": "2026-12-22T02:00:00.000Z",
+      "minPercent": 15,
+      "recruitDeadline": "2026-12-17"
+    },
+    {
+      "promotionId": 18955,
+      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 4회차 (12/22 11:00~12/24 11:00)",
+      "status": "READY",
+      "from": "2026-12-22T02:00:00.000Z",
+      "to": "2026-12-24T02:00:00.000Z",
+      "minPercent": 15,
+      "recruitDeadline": "2026-12-19"
     }
   ]
 }

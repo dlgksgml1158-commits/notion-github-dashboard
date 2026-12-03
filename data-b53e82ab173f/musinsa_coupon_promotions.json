@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-02T12:09:32.358536+00:00",
+  "updatedAt": "2026-12-03T15:30:52.193533+00:00",
   "items": [
+    {
+      "id": 6692,
+      "title": "[글로벌] 1211 주말특가 15%",
+      "status": "모집 중",
+      "type": "PROMOTION",
+      "typeName": "상품 쿠폰",
+      "couponDcType": "P",
+      "couponDcPercent": 15,
+      "couponDcPrice": null,
+      "couponData": "15%",
+      "rangeFrom": "2026-12-03T00:00:00",
+      "rangeTo": "2026-12-09T23:49:00",
+      "rangeDate": "2026-12-03 00:00 ~ 2026-12-09 23:49",
+      "publishFrom": "202612111000",
+      "publishTo": "202612141000",
+      "publishDate": "2026-12-11 10:00 ~ 2026-12-14 10:00",
+      "expiredFrom": "20261211",
+      "expiredTo": "20261214",
+      "usedDate": "2026-12-11 00:00 ~ 2026-12-14 23:59"
+    },
     {
       "id": 6685,
       "title": "[글로벌] 뉴이어_전기간 20%",
@@ -44,7 +64,7 @@
     {
       "id": 6657,
       "title": "[글로벌] 1204 주말특가 15%",
-      "status": "신청 중",
+      "status": "신청 완료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -264,7 +284,7 @@
     {
       "id": 6629,
       "title": "연말 빅세일 브랜드 전기간 20%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -604,7 +624,7 @@
     {
       "id": 6555,
       "title": "연말 결산 빅세일 30%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "CART",
       "typeName": "단일형 장바구니쿠폰",
       "couponDcType": "P",
@@ -624,7 +644,7 @@
     {
       "id": 6554,
       "title": "연말 결산 빅세일 20%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "CART",
       "typeName": "단일형 장바구니쿠폰",
       "couponDcType": "P",
@@ -644,7 +664,7 @@
     {
       "id": 6553,
       "title": "연말 결산 빅세일 15%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "CART",
       "typeName": "단일형 장바구니쿠폰",
       "couponDcType": "P",
@@ -664,7 +684,7 @@
     {
       "id": 6552,
       "title": "연말 결산 빅세일 10%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "CART",
       "typeName": "단일형 장바구니쿠폰",
       "couponDcType": "P",
@@ -684,7 +704,7 @@
     {
       "id": 6551,
       "title": "연말 결산 빅세일 5%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "CART",
       "typeName": "단일형 장바구니쿠폰",
       "couponDcType": "P",
@@ -884,7 +904,7 @@
     {
       "id": 6540,
       "title": "연말 결산 빅세일 30%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -904,7 +924,7 @@
     {
       "id": 6539,
       "title": "연말 결산 빅세일 20%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -924,7 +944,7 @@
     {
       "id": 6538,
       "title": "연말 결산 빅세일 15%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -944,7 +964,7 @@
     {
       "id": 6537,
       "title": "연말 결산 빅세일 10%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
@@ -964,7 +984,7 @@
     {
       "id": 6536,
       "title": "연말 결산 빅세일 5%",
-      "status": "모집 중",
+      "status": "모집 종료",
       "type": "PROMOTION",
       "typeName": "상품 쿠폰",
       "couponDcType": "P",
