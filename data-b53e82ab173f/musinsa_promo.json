@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-05T00:27:01.759298+00:00",
+  "updatedAt": "2026-12-05T08:40:24.284042+00:00",
   "items": [
     {
       "section": "클래식 슈즈위크",
@@ -105,6 +105,15 @@
     {
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
+      "name": "1460 8홀 레이스 로우 부츠 블랙 / 10072004",
+      "discountRate": 24,
+      "finalPrice": 213300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20170907/626637/626637_4_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/626637"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
       "name": "메이페어 3 홀 - 실버/아카디아 / 42864020",
       "discountRate": 30,
       "finalPrice": 153990,
@@ -119,15 +128,6 @@
       "finalPrice": 125950,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260810/7037240/7037240_17868514748800_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7037240"
-    },
-    {
-      "section": "클래식 슈즈위크",
-      "brand": "닥터마틴",
-      "name": "1461 3홀 슈즈 - 체리 레드 크레이지 호스 / 11838601",
-      "discountRate": 30,
-      "finalPrice": 160300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6886564/6886564_17857437710062_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6886564"
     },
     {
       "section": "클래식 슈즈위크",
@@ -214,8 +214,8 @@
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
       "name": "939 하이커 7타이 부츠 - 스파이스드 브라운+블랙 리퍼블릭 WP+카스타넷 / 43351200",
-      "discountRate": 5,
-      "finalPrice": 265050,
+      "discountRate": 12,
+      "finalPrice": 245520,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261015/7524022/7524022_17945426686175_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7524022"
     },
@@ -527,6 +527,24 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "에잇세컨즈",
+      "name": "날개사 풀오버  아이보리",
+      "discountRate": 19,
+      "finalPrice": 40420,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7702688"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "에잇세컨즈",
+      "name": "피그먼트 피치기모 커브드 팬츠  브라운",
+      "discountRate": 19,
+      "finalPrice": 48520,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702817/7702817_17937632888508_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7702817"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "릴리바이레드",
       "name": "과일청 립 글레이즈",
       "discountRate": 25,
@@ -704,24 +722,6 @@
       "finalPrice": 312990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7645968/7645968_17931803943345_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7645968"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "노스페이스",
-      "name": "WJH3GT001A 클리프 메리 제인 스니커즈 BLACK",
-      "discountRate": 5,
-      "finalPrice": 122550,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7752921/7752921_17942894031307_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7752921"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "이네기",
-      "name": "Contour Scoop Neck Top (sand beige)",
-      "discountRate": 15,
-      "finalPrice": 54400,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20261103/7697904/detail_7697904_17948151655889_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7697904"
     },
     {
       "section": "무배당발 플러스오더",
