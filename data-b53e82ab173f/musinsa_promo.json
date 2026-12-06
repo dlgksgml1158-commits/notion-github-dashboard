@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-05T23:40:53.827464+00:00",
+  "updatedAt": "2026-12-06T05:11:15.873984+00:00",
   "items": [
     {
       "section": "클래식 슈즈위크",
@@ -60,6 +60,15 @@
     {
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
+      "name": "1461 벤 3홀 슈즈 - 파실 브라운 / 43325201",
+      "discountRate": 40,
+      "finalPrice": 143400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7067303/7067303_17877171236971_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7067303"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
       "name": "에이프릴 첼시 부츠 - 블랙 아테나 / 43295001",
       "discountRate": 20,
       "finalPrice": 159200,
@@ -74,6 +83,15 @@
       "finalPrice": 135150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5893986/5893986_17688669618791_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5893986"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
+      "name": "1461 3홀 슈즈 - 체리 레드 크레이지 호스 / 11838601",
+      "discountRate": 30,
+      "finalPrice": 160300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6886564/6886564_17857437710062_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6886564"
     },
     {
       "section": "클래식 슈즈위크",
@@ -200,24 +218,6 @@
       "finalPrice": 220150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309733/7309733_17896233619403_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7309733"
-    },
-    {
-      "section": "클래식 슈즈위크",
-      "brand": "닥터마틴",
-      "name": "로웰 4홀 슈즈 - 스파이스 브라운 / 43321200",
-      "discountRate": 20,
-      "finalPrice": 207200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7067300/7067300_17877350275697_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7067300"
-    },
-    {
-      "section": "클래식 슈즈위크",
-      "brand": "닥터마틴",
-      "name": "2976 첼시부츠 스무스 블랙 / 11853001",
-      "discountRate": 50,
-      "finalPrice": 130000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20171106/665782/665782_4_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/665782"
     },
     {
       "section": "무배당발로 만나는\n겨울 추천 아이템",
@@ -545,24 +545,6 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "에잇세컨즈",
-      "name": "날개사 풀오버  아이보리",
-      "discountRate": 19,
-      "finalPrice": 40420,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702688/7702688_17949916490242_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7702688"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "에잇세컨즈",
-      "name": "피그먼트 피치기모 커브드 팬츠  브라운",
-      "discountRate": 19,
-      "finalPrice": 48520,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7702817/7702817_17937632888508_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7702817"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "릴리바이레드",
       "name": "과일청 립 글레이즈",
       "discountRate": 25,
@@ -722,6 +704,24 @@
       "finalPrice": 103200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7788153/7788153_17951586308274_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7788153"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "썸웨어버터",
+      "name": "Roden Reversible Mustang - Brown",
+      "discountRate": 28,
+      "finalPrice": 214560,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7640188/7640188_17949913344659_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7640188"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "하츠코시",
+      "name": "GRAY-SHI ARCHIVE LOOSE DENIM",
+      "discountRate": 35,
+      "finalPrice": 73440,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7757395/7757395_17954157508154_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7757395"
     },
     {
       "section": "무배당발 플러스오더",
