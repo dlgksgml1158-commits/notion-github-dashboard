@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-07T03:55:55.711197+00:00",
+  "updatedAt": "2026-12-07T14:34:49.945462+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -11,33 +11,6 @@
       "finalPrice": 71990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250715/5248912/5248912_17605155723728_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5248912"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "반스",
-      "name": "올드스쿨 - (껌)블랙:화이트 /  VN0001R1GI61",
-      "discountRate": 79,
-      "finalPrice": 17490,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20170227/490093/490093_2_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/490093"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드 우먼",
-      "name": "우먼즈 리브드 슬림 헨리 넥 니트 [미디엄 그레이]",
-      "discountRate": 20,
-      "finalPrice": 28720,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5661387/5661387_17683669395321_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5661387"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드 우먼",
-      "name": "[쿨탠다드] 우먼즈 심리스 Y존 커버 속바지 2팩",
-      "discountRate": 50,
-      "finalPrice": 12950,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250106/4699835/4699835_17447973093690_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4699835"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -104,6 +77,15 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "반스",
+      "name": "올드스쿨 - (껌)블랙:화이트 /  VN0001R1GI61",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20170227/490093/490093_2_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/490093"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "노말",
       "name": "토미르 2.0 블랙",
       "discountRate": 0,
@@ -113,12 +95,30 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 리브드 슬림 헨리 넥 니트 [미디엄 그레이]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5661387/5661387_17683669395321_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5661387"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "그로브",
       "name": "GRVR SPORTS_니트 집업_CHARCOAL",
       "discountRate": 0,
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20231206/3745488/3745488_17028846308969_500.jpg",
       "productUrl": "https://www.musinsa.com/products/3745488"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "[쿨탠다드] 우먼즈 심리스 Y존 커버 속바지 2팩",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250106/4699835/4699835_17447973093690_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4699835"
     },
     {
       "section": "연말 결산 오프닝 하루특가",
@@ -221,6 +221,15 @@
     },
     {
       "section": "연말 결산 오프닝 하루특가",
+      "brand": "그레이버",
+      "name": "[WOMAN] 보트 스터드 숄더백_2color",
+      "discountRate": 55,
+      "finalPrice": 46800,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20261105/7713853/detail_7713853_17948963151088_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7713853"
+    },
+    {
+      "section": "연말 결산 오프닝 하루특가",
       "brand": "샐리",
       "name": "퍼 트리밍 벨티드 디테쳐블 패딩 _I6D-CPD021",
       "discountRate": 73,
@@ -313,8 +322,8 @@
       "section": "연말 결산 오프닝 하루특가",
       "brand": "티뷰",
       "name": "헤어리 벨티드 하이넥 코트_V6D-CCT006",
-      "discountRate": 61,
-      "finalPrice": 77000,
+      "discountRate": 65,
+      "finalPrice": 69000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801914/7801914_17948099168473_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7801914"
     },
@@ -416,15 +425,6 @@
       "finalPrice": 73200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7713585/7713585_17938445331542_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7713585"
-    },
-    {
-      "section": "연말 결산 오프닝 하루특가",
-      "brand": "논타입",
-      "name": "MILITARY FUR-NECK FLIGHT BOMBER (BLACK)",
-      "discountRate": 43,
-      "finalPrice": 170430,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20261007/7469569/detail_7469569_17935965165117_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7469569"
     },
     {
       "section": "연말 결산 오프닝 하루특가",
@@ -545,6 +545,15 @@
     },
     {
       "section": "연말 결산 오프닝 하루특가",
+      "brand": "위캔더스",
+      "name": "KELLOGGS SKI PANTS (DENIM)",
+      "discountRate": 70,
+      "finalPrice": 47700,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250918/5486549/5486549_17616450329071_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5486549"
+    },
+    {
+      "section": "연말 결산 오프닝 하루특가",
       "brand": "토피",
       "name": "레귤러 스트레이트 데님 팬츠 (MID BLUE)",
       "discountRate": 45,
@@ -655,8 +664,8 @@
       "section": "연말 결산 오프닝 하루특가",
       "brand": "다미쉬",
       "name": "심볼 로고 경량 패딩 자켓_블랙",
-      "discountRate": 47,
-      "finalPrice": 62100,
+      "discountRate": 42,
+      "finalPrice": 69000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7789943/7789943_17945497847054_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7789943"
     },
@@ -873,7 +882,7 @@
       "name": "와이드 데님 팬츠 (LIGHT BLUE)",
       "discountRate": 35,
       "finalPrice": 31850,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20180914/858911/detail_858911_16982191325575_500.jpg",
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20180914/858911/858911_6_500.jpg",
       "productUrl": "https://www.musinsa.com/products/858911"
     },
     {
@@ -902,6 +911,15 @@
       "finalPrice": 39600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7048767/7048767_17877265341526_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7048767"
+    },
+    {
+      "section": "연말 결산 오프닝 하루특가",
+      "brand": "트릴리온",
+      "name": "컬러 워크 카라 집업 니트 자켓 [베이지]",
+      "discountRate": 60,
+      "finalPrice": 22990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250204/4758040/4758040_17388087698251_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4758040"
     },
     {
       "section": "연말 결산 오프닝 하루특가",
@@ -1001,24 +1019,6 @@
       "finalPrice": 34190,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260713/6832449/6832449_17853900231291_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6832449"
-    },
-    {
-      "section": "연말 결산 오프닝 하루특가",
-      "brand": "에이지오디",
-      "name": "스트랩 밴딩 와이드 슬랙스 [차콜 스트라이프]",
-      "discountRate": 30,
-      "finalPrice": 33600,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260119/5911292/5911292_17908230005411_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5911292"
-    },
-    {
-      "section": "연말 결산 오프닝 하루특가",
-      "brand": "아웃스탠딩",
-      "name": "W.W. II SELVEDGE STRAIGHT PANTS_REPAIR BLUE",
-      "discountRate": 30,
-      "finalPrice": 132300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260728/6941681/6941681_17860694654679_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6941681"
     },
     {
       "section": "96시간 특가",
@@ -1292,15 +1292,6 @@
     },
     {
       "section": "96시간 특가",
-      "brand": "슬릭글로우",
-      "name": "리벳 부츠컷 팬츠[블랙]",
-      "discountRate": 40,
-      "finalPrice": 29990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7697237/7697237_17951558954458_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7697237"
-    },
-    {
-      "section": "96시간 특가",
       "brand": "레세터",
       "name": "롱 파일 퍼 자켓_IVORY",
       "discountRate": 41,
@@ -1365,10 +1356,10 @@
     {
       "section": "96시간 특가",
       "brand": "어프레쉬",
-      "name": "[어프레쉬 X 백란] 와플 플리스 스냅 풀오버_4color",
+      "name": "와플 플리스 스냅 풀오버_4color",
       "discountRate": 43,
       "finalPrice": 36500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6966980/6966980_17954866252841_500.jpg",
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6966980/6966980_17951332658776_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6966980"
     },
     {
@@ -1386,7 +1377,7 @@
       "name": "롱 파일 퍼 자켓_COCOA",
       "discountRate": 41,
       "finalPrice": 65000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7689352/7689352_17951081564552_500.jpg",
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7689352/7689352_17966197009920_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7689352"
     },
     {
@@ -1921,6 +1912,15 @@
       "productUrl": "https://www.musinsa.com/products/7835323"
     },
     {
+      "section": "96시간 특가",
+      "brand": "디앤에스알",
+      "name": "워시드 텐셀 드레이프 슬랙스 블랙",
+      "discountRate": 30,
+      "finalPrice": 77000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7715594/7715594_17942089893699_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7715594"
+    },
+    {
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
       "name": "1461 앰배서더 -  블랙 / 31994001",
@@ -2031,6 +2031,15 @@
     {
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
+      "name": "939 하이커 7타이 부츠 - 스파이스드 브라운+블랙 리퍼블릭 WP+카스타넷 / 43351200",
+      "discountRate": 10,
+      "finalPrice": 251100,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261015/7524022/7524022_17945426686175_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7524022"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
       "name": "테마라 로퍼 - 블랙 폴리시드 스무스 / 41359001",
       "discountRate": 30,
       "finalPrice": 154000,
@@ -2117,6 +2126,15 @@
       "finalPrice": 167300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6886568/6886568_17857447245150_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6886568"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
+      "name": "1461 인페르노 3홀 - 블랙:실버 / 41765020",
+      "discountRate": 20,
+      "finalPrice": 183200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250701/5216099/5216099_17513475945063_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5216099"
     },
     {
       "section": "오직 무신사 뷰티",
