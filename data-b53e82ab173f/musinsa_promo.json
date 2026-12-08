@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-08T03:55:06.081051+00:00",
+  "updatedAt": "2026-12-08T15:04:40.721636+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -14,48 +14,12 @@
     },
     {
       "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드",
-      "name": "[시티 레저] CN 후디드 쉘 파카 [머드 그레이]",
-      "discountRate": 65,
-      "finalPrice": 45990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250811/5310355/5310355_17580850713698_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5310355"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드",
-      "name": "웨스턴 패딩 베스트 [블랙]",
-      "discountRate": 61,
-      "finalPrice": 34990,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250701/5215583/5215583_17593714609808_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5215583"
-    },
-    {
-      "section": "한정수량 선착순 특가",
       "brand": "푸마",
       "name": "푸마 X 무신사 T7 트랙 팬츠 - 아몬드 / 638016-87",
       "discountRate": 50,
       "finalPrice": 49190,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260116/5901747/5901747_17700073885722_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5901747"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "라라츄",
-      "name": "스퀘어 듀얼 브로우",
-      "discountRate": 74,
-      "finalPrice": 6730,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260417/6329018/6329018_17771102467041_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6329018"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "루블리스",
-      "name": "PDRN200 히알루론산 수분 광채 세럼",
-      "discountRate": 76,
-      "finalPrice": 9300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6282442/6282442_17766754518298_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6282442"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -74,6 +38,24 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240905/4409450/4409450_17700190316137_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4409450"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드",
+      "name": "[시티 레저] CN 후디드 쉘 파카 [머드 그레이]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250811/5310355/5310355_17580850713698_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5310355"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드",
+      "name": "웨스턴 패딩 베스트 [블랙]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250701/5215583/5215583_17593714609808_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5215583"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -110,6 +92,24 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240814/4332101/4332101_17322574920384_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4332101"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "라라츄",
+      "name": "스퀘어 듀얼 브로우",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260417/6329018/6329018_17771102467041_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6329018"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "루블리스",
+      "name": "PDRN200 히알루론산 수분 광채 세럼",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260409/6282442/6282442_17766754518298_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6282442"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -374,15 +374,6 @@
     },
     {
       "section": "96시간 특가",
-      "brand": "칙스",
-      "name": "라운드넥 가디건 블랙",
-      "discountRate": 56,
-      "finalPrice": 25030,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5895075/5895075_17683758889545_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5895075"
-    },
-    {
-      "section": "96시간 특가",
       "brand": "산리오",
       "name": "헬로키티 방한샌들",
       "discountRate": 39,
@@ -506,6 +497,15 @@
       "finalPrice": 34000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7704070/7704070_17937706044648_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7704070"
+    },
+    {
+      "section": "96시간 특가",
+      "brand": "베르드누아",
+      "name": "레더 트림 스웨이드 토트백(블랙)",
+      "discountRate": 30,
+      "finalPrice": 76300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7721851/7721851_17938844545041_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7721851"
     },
     {
       "section": "96시간 특가",
@@ -700,8 +700,8 @@
       "section": "96시간 특가",
       "brand": "에트오소메",
       "name": "Curly Toggle Fur Jacket (Black)",
-      "discountRate": 25,
-      "finalPrice": 180750,
+      "discountRate": 36,
+      "finalPrice": 153640,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7704066/7704066_17937747861582_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7704066"
     },
@@ -797,15 +797,6 @@
     },
     {
       "section": "96시간 특가",
-      "brand": "이히하",
-      "name": "Nordic toggle fur JK",
-      "discountRate": 50,
-      "finalPrice": 105340,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261127/7905561/7905561_17960256272351_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7905561"
-    },
-    {
-      "section": "96시간 특가",
       "brand": "고블루",
       "name": "Sheer Lightweight Inner Cuff Puffer Jacket (Grey)",
       "discountRate": 49,
@@ -862,8 +853,8 @@
       "section": "96시간 특가",
       "brand": "나인식스뉴욕",
       "name": "캐주얼 딥 V넥 루즈핏 긴팔 니트 (NQ4KT053L0)",
-      "discountRate": 72,
-      "finalPrice": 32900,
+      "discountRate": 75,
+      "finalPrice": 29900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261123/7867747/7867747_17954192771317_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7867747"
     },
@@ -979,8 +970,8 @@
       "section": "96시간 특가",
       "brand": "에트오소메",
       "name": "Curly Toggle Fur Jacket (Ivory)",
-      "discountRate": 25,
-      "finalPrice": 180750,
+      "discountRate": 36,
+      "finalPrice": 153640,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261104/7704063/7704063_17956586395212_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7704063"
     },
@@ -1019,6 +1010,15 @@
       "finalPrice": 77000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261105/7715594/7715594_17942089893699_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7715594"
+    },
+    {
+      "section": "96시간 특가",
+      "brand": "플레어업",
+      "name": "Hooded Double Wool Coat (FL-061_Black)",
+      "discountRate": 23,
+      "finalPrice": 198140,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7800300/7800300_17951433351262_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7800300"
     },
     {
       "section": "클래식 슈즈위크",
@@ -1064,15 +1064,6 @@
       "finalPrice": 138990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260825/7153424/7153424_17895571800256_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7153424"
-    },
-    {
-      "section": "클래식 슈즈위크",
-      "brand": "닥터마틴",
-      "name": "1461 벤 3홀 슈즈 - 파실 브라운 / 43325201",
-      "discountRate": 40,
-      "finalPrice": 143400,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7067303/7067303_17877171236971_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7067303"
     },
     {
       "section": "클래식 슈즈위크",
@@ -1203,20 +1194,29 @@
     {
       "section": "클래식 슈즈위크",
       "brand": "닥터마틴",
-      "name": "1461 3홀 슈즈 - 체리 레드 크레이지 호스 / 11838601",
-      "discountRate": 30,
-      "finalPrice": 160300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260721/6886564/6886564_17857437710062_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6886564"
-    },
-    {
-      "section": "클래식 슈즈위크",
-      "brand": "닥터마틴",
       "name": "2976 첼시부츠 YS 크레이지 호스 다크 브라운 / 27486201",
       "discountRate": 15,
       "finalPrice": 237150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20220330/2457558/2457558_2_500.jpg",
       "productUrl": "https://www.musinsa.com/products/2457558"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
+      "name": "로웰 4홀 슈즈 - 스파이스 브라운 / 43321200",
+      "discountRate": 30,
+      "finalPrice": 181300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7067300/7067300_17877350275697_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7067300"
+    },
+    {
+      "section": "클래식 슈즈위크",
+      "brand": "닥터마틴",
+      "name": "1461 인페르노 3홀 - 블랙:실버 / 41765020",
+      "discountRate": 20,
+      "finalPrice": 183200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250701/5216099/5216099_17513475945063_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5216099"
     },
     {
       "section": "오직 무신사 뷰티",
@@ -1321,8 +1321,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "기준",
       "name": "[니들 PICK] Arc Puffer Jacket_BLACK",
-      "discountRate": 37,
-      "finalPrice": 224800,
+      "discountRate": 45,
+      "finalPrice": 196710,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260930/7426625/7426625_17953990095301_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7426625"
     },
@@ -1456,8 +1456,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "어패럴아카이브",
       "name": "Linto wool boucle half coat - Ivory",
-      "discountRate": 19,
-      "finalPrice": 180630,
+      "discountRate": 37,
+      "finalPrice": 140490,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7811466/7811466_17951498081886_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7811466"
     },
