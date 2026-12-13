@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-12T20:21:09.827724+00:00",
-  "startDate": "2026-09-13",
-  "endDate": "2026-12-12",
+  "updatedAt": "2026-12-13T08:58:42.430215+00:00",
+  "startDate": "2026-09-14",
+  "endDate": "2026-12-13",
   "items": [
     {
       "rank": 1,
       "goodsNo": "3782367",
       "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
       "styleNo": "ELP60L018",
-      "qty": 253,
-      "salesAmt": 8688410
+      "qty": 252,
+      "salesAmt": 8643380
     },
     {
       "rank": 2,
@@ -173,14 +173,6 @@
     },
     {
       "rank": 22,
-      "goodsNo": "4135047",
-      "name": "크롭 스트레이트 데님팬츠 (워시드 그레이)",
-      "styleNo": "EHQ21L010",
-      "qty": 10,
-      "salesAmt": 370600
-    },
-    {
-      "rank": 23,
       "goodsNo": "5357914",
       "name": "[리얼 레더] 말가죽 포인트 스웨이드 트러커 재킷 [브라운]",
       "styleNo": "EKX11J119",
@@ -188,12 +180,20 @@
       "salesAmt": 1957250
     },
     {
-      "rank": 24,
+      "rank": 23,
       "goodsNo": "4379878",
       "name": "[SET][ 블레이저 OR 초어자켓 선택] 오버사이즈 코듀로이 셋업 (브라운)",
       "styleNo": "EIJ09_EIP09",
       "qty": 10,
       "salesAmt": 1079710
+    },
+    {
+      "rank": 24,
+      "goodsNo": "4135047",
+      "name": "크롭 스트레이트 데님팬츠 (워시드 그레이)",
+      "styleNo": "EHQ21L010",
+      "qty": 9,
+      "salesAmt": 327000
     },
     {
       "rank": 25,
@@ -6397,40 +6397,6 @@
         "styleNo": "EIJ09_EIP09",
         "qty": 1,
         "salesAmt": 138560
-      }
-    ],
-    "2026-09-13": [
-      {
-        "rank": 1,
-        "goodsNo": "5357909",
-        "name": "[리얼 레더] 절개 디테일 스웨이드 카코트 [블랙]",
-        "styleNo": "EKX80H319",
-        "qty": 1,
-        "salesAmt": 282450
-      },
-      {
-        "rank": 2,
-        "goodsNo": "3782367",
-        "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
-        "styleNo": "ELP60L018",
-        "qty": 1,
-        "salesAmt": 45030
-      },
-      {
-        "rank": 3,
-        "goodsNo": "4135048",
-        "name": "크롭 스트레이트 데님팬츠 (크림)",
-        "styleNo": "EHQ23L010",
-        "qty": 1,
-        "salesAmt": 43600
-      },
-      {
-        "rank": 4,
-        "goodsNo": "4135047",
-        "name": "크롭 스트레이트 데님팬츠 (워시드 그레이)",
-        "styleNo": "EHQ21L010",
-        "qty": 1,
-        "salesAmt": 43600
       }
     ]
   }
