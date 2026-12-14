@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-13T08:57:00.598923+00:00",
+  "updatedAt": "2026-12-14T00:31:14.609155+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -11,24 +11,6 @@
       "finalPrice": 16990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20220907/2778661/2778661_17286354598495_500.jpg",
       "productUrl": "https://www.musinsa.com/products/2778661"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "아디다스",
-      "name": "팀가이스트 아디컬러 트랙 팬츠 - 블랙:화이트 / KD5863",
-      "discountRate": 64,
-      "finalPrice": 39240,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260211/6009398/6009398_17708562759423_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6009398"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "닥터오라클",
-      "name": "EPL 데일리 선블록 SPF50+ PA+++ 50ml",
-      "discountRate": 64,
-      "finalPrice": 13500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260330/6217833/6217833_17750358364689_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6217833"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -77,12 +59,30 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "아디다스",
+      "name": "팀가이스트 아디컬러 트랙 팬츠 - 블랙:화이트 / KD5863",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260211/6009398/6009398_17708562759423_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6009398"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "갸스비",
       "name": "컬크림 웨이브&홀드 150ml",
       "discountRate": 0,
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6237859/6237859_17751832061732_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6237859"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "닥터오라클",
+      "name": "EPL 데일리 선블록 SPF50+ PA+++ 50ml",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260330/6217833/6217833_17750358364689_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6217833"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -106,8 +106,8 @@
       "section": "72시간 특가",
       "brand": "티뷰",
       "name": "숄 카라 페플럼 니트_V6D-CKN011",
-      "discountRate": 79,
-      "finalPrice": 24900,
+      "discountRate": 78,
+      "finalPrice": 25790,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801960/7801960_17948100355499_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7801960"
     },
@@ -223,8 +223,8 @@
       "section": "72시간 특가",
       "brand": "샐리",
       "name": "퍼 트리밍 벨티드 디테쳐블 패딩 _I6D-CPD021",
-      "discountRate": 73,
-      "finalPrice": 49000,
+      "discountRate": 72,
+      "finalPrice": 50780,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7820933/7820933_17949675421459_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7820933"
     },
@@ -277,8 +277,8 @@
       "section": "72시간 특가",
       "brand": "티뷰",
       "name": "헤어리 벨티드 하이넥 코트_V6D-CCT006",
-      "discountRate": 65,
-      "finalPrice": 69000,
+      "discountRate": 64,
+      "finalPrice": 71460,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801914/7801914_17948099168473_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7801914"
     },
@@ -340,8 +340,8 @@
       "section": "72시간 특가",
       "brand": "티뷰",
       "name": "이지 웨어 밴딩 융기모 스커트_V6D-CSK015",
-      "discountRate": 75,
-      "finalPrice": 24900,
+      "discountRate": 74,
+      "finalPrice": 25790,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261118/7820967/7820967_17949676608731_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7820967"
     },
@@ -437,15 +437,6 @@
     },
     {
       "section": "72시간 특가",
-      "brand": "누아트 스튜디오",
-      "name": "스웨이드 호보 빅 숄더백 2colors",
-      "discountRate": 55,
-      "finalPrice": 15820,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261021/7580334/7580334_17957599328010_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7580334"
-    },
-    {
-      "section": "72시간 특가",
       "brand": "코이리스",
       "name": "루펜 하이넥 히든 버튼 하프 코트 (2컬러)",
       "discountRate": 55,
@@ -484,8 +475,8 @@
       "section": "72시간 특가",
       "brand": "티뷰",
       "name": "레이스 슬림 홀터넥 니트_V6D-CKN012",
-      "discountRate": 75,
-      "finalPrice": 29900,
+      "discountRate": 74,
+      "finalPrice": 30800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801963/7801963_17948100428427_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7801963"
     },
@@ -565,8 +556,8 @@
       "section": "72시간 특가",
       "brand": "티뷰",
       "name": "퍼 라이닝 트리밍 숏 패딩_V6D-CPD006",
-      "discountRate": 74,
-      "finalPrice": 39000,
+      "discountRate": 73,
+      "finalPrice": 40400,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7801917/7801917_17968054031976_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7801917"
     },
@@ -592,8 +583,8 @@
       "section": "72시간 특가",
       "brand": "샐리",
       "name": "벨벳 트레이닝 융기모 팬츠_I6D-CPT011",
-      "discountRate": 74,
-      "finalPrice": 33000,
+      "discountRate": 71,
+      "finalPrice": 36900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261111/7766408/7766408_17943799337799_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7766408"
     },
@@ -824,15 +815,6 @@
     },
     {
       "section": "72시간 특가",
-      "brand": "나이엔",
-      "name": "클로버 버튼 퍼 무스탕 코트",
-      "discountRate": 52,
-      "finalPrice": 76320,
-      "imgUrl": "https://image.msscdn.net/images/prd_img/20261113/7790330/detail_7790330_17949932265621_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7790330"
-    },
-    {
-      "section": "72시간 특가",
       "brand": "아디다스",
       "name": "트레포일 스마트폰 장갑 - 블랙 / JW7908",
       "discountRate": 29,
@@ -1003,6 +985,24 @@
       "productUrl": "https://www.musinsa.com/products/6751680"
     },
     {
+      "section": "72시간 특가",
+      "brand": "어패럴아카이브",
+      "name": "Mobe high-neck teddy mustang - Camel",
+      "discountRate": 37,
+      "finalPrice": 150570,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7646559/7646559_17935977192682_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7646559"
+    },
+    {
+      "section": "72시간 특가",
+      "brand": "칙스",
+      "name": "브이넥 7부 슬림 티셔츠 네이비",
+      "discountRate": 40,
+      "finalPrice": 27600,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260917/7357262/7357262_17896286538431_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7357262"
+    },
+    {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
       "name": "NY Cross Damage Cap (Black)",
@@ -1023,38 +1023,11 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Snap Cuffs Cotton Jacket (Black)",
-      "discountRate": 45,
-      "finalPrice": 103900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260928/7409701/7409701_17907610589842_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7409701"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "New Vision Destroyed Washed Cap (Black)",
-      "discountRate": 20,
-      "finalPrice": 52000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240129/3830466/3830466_17427796824858_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/3830466"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
       "name": "Vintage Maxi Tote Bag",
       "discountRate": 30,
       "finalPrice": 97300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309783/7309783_17909960907285_500.jpeg",
       "productUrl": "https://www.musinsa.com/products/7309783"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "Cross Destroyed Cap (Black)",
-      "discountRate": 20,
-      "finalPrice": 60800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240619/4205345/4205345_17261604267266_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4205345"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1068,20 +1041,29 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Washed Crop Bomber (Black)",
+      "name": "Graphic Henley Neck L/S Tee (Black)",
       "discountRate": 50,
-      "finalPrice": 109500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309754/7309754_17895440540336_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7309754"
+      "finalPrice": 42500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311294/7311294_17896099016168_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7311294"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "ESTATE Cross Flat Cap (Black)",
-      "discountRate": 50,
-      "finalPrice": 32500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147760/7147760_17876347463317_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7147760"
+      "name": "Cross Destroyed Cap (Black)",
+      "discountRate": 20,
+      "finalPrice": 60800,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240619/4205345/4205345_17261604267266_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4205345"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "New Vision Destroyed Washed Cap (Black)",
+      "discountRate": 20,
+      "finalPrice": 52000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240129/3830466/3830466_17427796824858_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3830466"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1095,24 +1077,6 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "(BASE) GLOVE LONG SLEEVE (GRAY)",
-      "discountRate": 55,
-      "finalPrice": 35100,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260303/6070113/6070113_17725340764452_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6070113"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "DUSTLINE MESH CAP (KHAKI)",
-      "discountRate": 50,
-      "finalPrice": 31000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6418020/6418020_17780392326399_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6418020"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
       "name": "Brush Washed Scarf (Black)",
       "discountRate": 30,
       "finalPrice": 24500,
@@ -1122,11 +1086,11 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Graphic Henley Neck L/S Tee (Black)",
+      "name": "ESTATE Cross Flat Cap (Black)",
       "discountRate": 50,
-      "finalPrice": 42500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311294/7311294_17896099016168_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7311294"
+      "finalPrice": 32500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147760/7147760_17876347463317_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7147760"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1140,20 +1104,11 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Washed Raw Edge Denim (Blue)",
-      "discountRate": 40,
-      "finalPrice": 99000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147763/7147763_17876339922390_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7147763"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "Destroyed Painting Washed Denim (Black)",
-      "discountRate": 40,
-      "finalPrice": 105000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147768/7147768_17876308122002_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7147768"
+      "name": "DUSTLINE MESH CAP (KHAKI)",
+      "discountRate": 50,
+      "finalPrice": 31000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6418020/6418020_17780392326399_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6418020"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1167,33 +1122,6 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Destroyed Rivet L/S Tee",
-      "discountRate": 40,
-      "finalPrice": 51000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311298/7311298_17896098107095_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7311298"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "(GEAR) LABEL WASHED HOODIE (BLUE)",
-      "discountRate": 55,
-      "finalPrice": 47250,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250226/4836654/4836654_17405606670905_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4836654"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "(BASE) TUCK DENIM PANTS (BLUE)",
-      "discountRate": 60,
-      "finalPrice": 58000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260303/6069812/6069812_17725149858698_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6069812"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
       "name": "(BASE) STRIPE POCKET LONG SLEEVE (GRAY)",
       "discountRate": 55,
       "finalPrice": 40050,
@@ -1203,11 +1131,29 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "SIGNATURE LOGO WAFFLE L/S TEE (BLACK)",
+      "name": "Snap Cuffs Cotton Jacket (Black)",
+      "discountRate": 45,
+      "finalPrice": 103900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260928/7409701/7409701_17907610589842_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7409701"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "Washed Crop Bomber (Black)",
       "discountRate": 50,
-      "finalPrice": 49000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260212/6018858/6018858_17708869872187_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6018858"
+      "finalPrice": 109500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309754/7309754_17895440540336_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7309754"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "Washed Raw Edge Denim (Blue)",
+      "discountRate": 40,
+      "finalPrice": 99000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147763/7147763_17876339922390_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7147763"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1221,29 +1167,47 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "(BASE) SNAP SLEEVE HENLEY NECK TEE (BLACK)",
-      "discountRate": 50,
-      "finalPrice": 47500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250915/5460075/5460075_17579124916907_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5460075"
+      "name": "(GEAR) LABEL WASHED HOODIE (BLUE)",
+      "discountRate": 55,
+      "finalPrice": 47250,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250226/4836654/4836654_17405606670905_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4836654"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
-      "name": "Distressed Eyelet Beanie (Black)",
-      "discountRate": 45,
-      "finalPrice": 31900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309769/7309769_17894577845097_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7309769"
-    },
-    {
-      "section": "쿠폰으로 만나는\n연말 인기 아이템",
-      "brand": "이티씨이",
-      "name": "RAW-SPRAYED T-SHIRTS (CHARCOAL)",
+      "name": "Destroyed Rivet L/S Tee",
       "discountRate": 40,
-      "finalPrice": 43200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6416983/6416983_17788264684137_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6416983"
+      "finalPrice": 51000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311298/7311298_17896098107095_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7311298"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "(BASE) TUCK DENIM PANTS (BLUE)",
+      "discountRate": 60,
+      "finalPrice": 58000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260303/6069812/6069812_17725149858698_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6069812"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "Destroyed Painting Washed Denim (Black)",
+      "discountRate": 40,
+      "finalPrice": 105000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7147768/7147768_17876308122002_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7147768"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "(BASE) GLOVE LONG SLEEVE (GRAY)",
+      "discountRate": 55,
+      "finalPrice": 35100,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260303/6070113/6070113_17725340764452_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6070113"
     },
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
@@ -1266,11 +1230,47 @@
     {
       "section": "쿠폰으로 만나는\n연말 인기 아이템",
       "brand": "이티씨이",
+      "name": "SIGNATURE LOGO WAFFLE L/S TEE (BLACK)",
+      "discountRate": 50,
+      "finalPrice": 49000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260212/6018858/6018858_17708869872187_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6018858"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
       "name": "SIGNATURE LOGO WAFFLE L/S TEE (KHAKI)",
       "discountRate": 50,
       "finalPrice": 49000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260212/6018855/6018855_17708889446184_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6018855"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "(BASE) SNAP SLEEVE HENLEY NECK TEE (BLACK)",
+      "discountRate": 50,
+      "finalPrice": 47500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250915/5460075/5460075_17579124916907_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5460075"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "RAW-SPRAYED T-SHIRTS (CHARCOAL)",
+      "discountRate": 40,
+      "finalPrice": 43200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260504/6416983/6416983_17788264684137_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6416983"
+    },
+    {
+      "section": "쿠폰으로 만나는\n연말 인기 아이템",
+      "brand": "이티씨이",
+      "name": "Distressed Eyelet Beanie (Black)",
+      "discountRate": 45,
+      "finalPrice": 31900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7309769/7309769_17894577845097_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7309769"
     },
     {
       "section": "오직 무신사 뷰티",
@@ -1280,6 +1280,15 @@
       "finalPrice": 47520,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240326/3992824/3992824_17942868649396_500.jpg",
       "productUrl": "https://www.musinsa.com/products/3992824"
+    },
+    {
+      "section": "오직 무신사 뷰티",
+      "brand": "에스트라",
+      "name": "아토베리어365 로션 150ml 3개",
+      "discountRate": 30,
+      "finalPrice": 69300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251103/5676852/5676852_17931513847493_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5676852"
     },
     {
       "section": "오직 무신사 뷰티",
@@ -1298,15 +1307,6 @@
       "finalPrice": 47520,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240513/4124823/4124823_17920494463351_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4124823"
-    },
-    {
-      "section": "오직 무신사 뷰티",
-      "brand": "에스트라",
-      "name": "아토베리어365 로션 150ml 3개",
-      "discountRate": 30,
-      "finalPrice": 69300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251103/5676852/5676852_17931513847493_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5676852"
     },
     {
       "section": "오직 무신사 뷰티",
@@ -1510,8 +1510,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "씨타",
       "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
-      "discountRate": 41,
-      "finalPrice": 52340,
+      "discountRate": 33,
+      "finalPrice": 59810,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7751368"
     },
@@ -1573,8 +1573,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "씨타",
       "name": "Terry Leg Warmer Layered Pants_CTB598(Charcoal)",
-      "discountRate": 41,
-      "finalPrice": 52340,
+      "discountRate": 33,
+      "finalPrice": 59810,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805798/7805798_17950126318183_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7805798"
     },
@@ -1589,12 +1589,12 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "비터셀즈",
-      "name": "홀리데이 쉬피 스웨터-옐로우",
-      "discountRate": 16,
-      "finalPrice": 73660,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7803141/7803141_17950736317201_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7803141"
+      "brand": "르",
+      "name": "handmade high-neck raglan coat (melange gray)",
+      "discountRate": 52,
+      "finalPrice": 223200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751357/7751357_17942817031264_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7751357"
     }
   ]
 }
