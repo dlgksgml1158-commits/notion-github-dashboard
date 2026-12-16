@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:22:54.106283+00:00",
+  "updatedAt": "2026-12-16T06:16:19.887935+00:00",
   "items": [
     {
       "promotionId": 19109,
@@ -30,7 +30,7 @@
     },
     {
       "promotionId": 19103,
-      "name": "2027 클리어런스 페스타 - 일반세일",
+      "name": "2027 클리어런스 빅세일 - 일반세일",
       "status": "READY",
       "from": "2027-01-11T01:30:00.000Z",
       "to": "2027-01-21T02:00:00.000Z",
@@ -98,7 +98,7 @@
       "from": "2027-01-02T15:00:00.000Z",
       "to": "2027-01-05T01:00:00.000Z",
       "minPercent": 20,
-      "recruitDeadline": "2026-12-31"
+      "recruitDeadline": null
     },
     {
       "promotionId": 19028,
@@ -107,7 +107,7 @@
       "from": "2026-12-31T15:00:00.000Z",
       "to": "2027-01-02T15:00:00.000Z",
       "minPercent": 20,
-      "recruitDeadline": "2026-12-29"
+      "recruitDeadline": null
     },
     {
       "promotionId": 19028,
@@ -116,7 +116,7 @@
       "from": "2026-12-28T01:00:00.000Z",
       "to": "2026-12-31T15:00:00.000Z",
       "minPercent": 20,
-      "recruitDeadline": "2026-12-25"
+      "recruitDeadline": null
     },
     {
       "promotionId": 19028,
@@ -130,7 +130,7 @@
     {
       "promotionId": 18955,
       "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 타임특가 2회차 (12/18 11:00~12/20 11:00)",
-      "status": "READY",
+      "status": "RECRUIT_END",
       "from": "2026-12-18T02:00:00.000Z",
       "to": "2026-12-20T02:00:00.000Z",
       "minPercent": 15,
