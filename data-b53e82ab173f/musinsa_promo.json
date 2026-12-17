@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-17T11:23:15.641190+00:00",
+  "updatedAt": "2026-12-17T17:29:32.321596+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -680,15 +680,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "마하그리드",
-      "name": "ORIGIN LOGO CREWNECK CHARCOAL(MG2BSMM485A)",
-      "discountRate": 65,
-      "finalPrice": 17150,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20200924/1623089/1623089_2_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1623089"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "엘엑스티",
       "name": "기모 코튼 뒷밴딩 세미와이드 치노 팬츠 [블랙]",
       "discountRate": 45,
@@ -1019,6 +1010,15 @@
       "finalPrice": 34450,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240314/3954271/3954271_17455448275917_500.jpg",
       "productUrl": "https://www.musinsa.com/products/3954271"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "음",
+      "name": "여자 헤비후리스 기모안감 와이드밴딩팬츠",
+      "discountRate": 48,
+      "finalPrice": 25800,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261026/7620602/7620602_17930593637630_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7620602"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
@@ -1949,15 +1949,6 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "코오롱스포츠",
-      "name": "여성 안타티카 울 프리미어 롱 헤비 다운 재킷 TVJDW26664MML",
-      "discountRate": 11,
-      "finalPrice": 1600000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261117/7807779/7807779_17949728342362_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7807779"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "돈키",
       "name": "메이블 숄더백 - 7color",
       "discountRate": 44,
@@ -1973,6 +1964,15 @@
       "finalPrice": 48600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7859511/7859511_17954113977242_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7859511"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "뉴욕웍스",
+      "name": "Embossed Rose Knit Long Muffler (2color)_Ivory",
+      "discountRate": 33,
+      "finalPrice": 23280,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20261118/7825235/detail_7825235_17969739732833_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7825235"
     }
   ]
 }
