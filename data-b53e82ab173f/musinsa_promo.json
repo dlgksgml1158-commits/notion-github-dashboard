@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-17T21:40:32.277260+00:00",
+  "updatedAt": "2026-12-18T01:07:21.146505+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -16,8 +16,8 @@
       "section": "한정수량 선착순 특가",
       "brand": "푸마",
       "name": "H-Street OG - 아이보리:실버 / 403692-05",
-      "discountRate": 39,
-      "finalPrice": 79000,
+      "discountRate": 30,
+      "finalPrice": 90300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250507/5091153/5091153_17467535796115_500.png",
       "productUrl": "https://www.musinsa.com/products/5091153"
     },
@@ -29,15 +29,6 @@
       "finalPrice": 26950,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240604/4175678/4175678_17177391025159_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4175678"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "캐피탈 라디오 튠즈",
-      "name": "RECORD WAPPEN 롱슬리브 gray",
-      "discountRate": 76,
-      "finalPrice": 9360,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20201007/1639175/1639175_1_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1639175"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -110,6 +101,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260326/6204049/6204049_17749384773109_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6204049"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "캐피탈 라디오 튠즈",
+      "name": "RECORD WAPPEN 롱슬리브 gray",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20201007/1639175/1639175_1_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1639175"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -1013,12 +1013,12 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "수아레",
-      "name": "캐시미어 100 데일리 머플러 - 6 COLOR",
-      "discountRate": 26,
-      "finalPrice": 52350,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251030/5666648/5666648_17618826845880_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5666648"
+      "brand": "매드고트",
+      "name": "스플릿 하프문 메신저백_블랙 (Small)",
+      "discountRate": 6,
+      "finalPrice": 112000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250327/4951342/4951342_17455451416744_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4951342"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
