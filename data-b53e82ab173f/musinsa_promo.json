@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-19T15:17:10.882882+00:00",
+  "updatedAt": "2026-12-19T19:27:32.247271+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -29,15 +29,6 @@
       "finalPrice": 14990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250722/5262841/5262841_17540275311112_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5262841"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "포레덤",
-      "name": "더마 릴리프 크림(120ml)",
-      "discountRate": 61,
-      "finalPrice": 37720,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260326/6204056/6204056_17749382228757_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6204056"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -101,6 +92,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20201007/1639032/1639032_1_500.jpg",
       "productUrl": "https://www.musinsa.com/products/1639032"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "포레덤",
+      "name": "더마 릴리프 크림(120ml)",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260326/6204056/6204056_17749382228757_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6204056"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -1114,8 +1114,8 @@
       "section": "2026 무신사 뷰티 어워즈",
       "brand": "보다나",
       "name": "글램웨이브 봉고데기 40mm 아이보리무드",
-      "discountRate": 22,
-      "finalPrice": 74130,
+      "discountRate": 17,
+      "finalPrice": 79000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250307/4872091/4872091_17969733908095_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4872091"
     },
