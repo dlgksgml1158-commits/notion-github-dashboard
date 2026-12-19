@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-19T03:25:55.726438+00:00",
+  "updatedAt": "2026-12-19T09:47:17.067290+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -20,15 +20,6 @@
       "finalPrice": 34970,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20220708/2653657/2653657_16953491115730_500.jpg",
       "productUrl": "https://www.musinsa.com/products/2653657"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "클락스 오리지널스",
-      "name": "(남성) 왈라비 - 블랙 스웨이드 / 26155519",
-      "discountRate": 40,
-      "finalPrice": 148590,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250616/5188350/5188350_17503786706591_500.png",
-      "productUrl": "https://www.musinsa.com/products/5188350"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -77,6 +68,15 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "클락스 오리지널스",
+      "name": "(남성) 왈라비 - 블랙 스웨이드 / 26155519",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250616/5188350/5188350_17503786706591_500.png",
+      "productUrl": "https://www.musinsa.com/products/5188350"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "머렐",
       "name": "(여성) 정글 목 - 건스모크 / M26A1-WOL507",
       "discountRate": 0,
@@ -122,15 +122,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "스탠다드에러",
-      "name": "87-STAN349 핸드 워머 후드 경량패딩 라이트그레이",
-      "discountRate": 73,
-      "finalPrice": 29900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261109/7740954/7740954_17956743800511_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7740954"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "스켈리웩",
       "name": "에센셜 로고 와이드 플리스 팬츠[틸그린]",
       "discountRate": 36,
@@ -160,8 +151,8 @@
       "section": "48시간 특가",
       "brand": "나인식스뉴욕",
       "name": "소프트 V넥 반버튼 긴팔 니트 (NQ4KT066L0)",
-      "discountRate": 74,
-      "finalPrice": 27900,
+      "discountRate": 76,
+      "finalPrice": 25900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261126/7898254/7898254_17956843698727_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7898254"
     },
@@ -1010,6 +1001,15 @@
       "finalPrice": 33600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260828/7192425/7192425_17882473416136_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7192425"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "슈피트",
+      "name": "6.5cm 와이드 더비슈즈 볼륨 스웨이드 베이지 구두 SFT-114",
+      "discountRate": 10,
+      "finalPrice": 58320,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260426/6378533/6378533_17771340624076_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6378533"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
