@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-19T09:47:17.067290+00:00",
+  "updatedAt": "2026-12-19T15:17:10.882882+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -29,15 +29,6 @@
       "finalPrice": 14990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250722/5262841/5262841_17540275311112_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5262841"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "캐피탈 라디오 튠즈",
-      "name": "APPLE FULL LOGO 스웨트셔츠 black",
-      "discountRate": 76,
-      "finalPrice": 14160,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20201007/1639032/1639032_1_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/1639032"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -101,6 +92,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5893673/5893673_17684397115202_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5893673"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "캐피탈 라디오 튠즈",
+      "name": "APPLE FULL LOGO 스웨트셔츠 black",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20201007/1639032/1639032_1_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/1639032"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -914,15 +914,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "르아르",
-      "name": "A2 스웨이드 블루종 자켓 [블랙]",
-      "discountRate": 40,
-      "finalPrice": 92900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260821/7129151/7129151_17948753147988_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7129151"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "오우사",
       "name": "소프트 스트라이프 헨리넥 니트 - 네이비",
       "discountRate": 22,
@@ -1010,6 +1001,15 @@
       "finalPrice": 58320,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260426/6378533/6378533_17771340624076_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6378533"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "르아르",
+      "name": "에센셜 플리스 조거 팬츠 [코발트]",
+      "discountRate": 32,
+      "finalPrice": 34000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260824/7140477/7140477_17955660512994_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7140477"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
@@ -1879,8 +1879,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "미쏘",
       "name": "울혼방 벨티드 하프코트_MIWJHGCB01",
-      "discountRate": 15,
-      "finalPrice": 109650,
+      "discountRate": 30,
+      "finalPrice": 90300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261113/7788153/7788153_17969501774428_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7788153"
     },
