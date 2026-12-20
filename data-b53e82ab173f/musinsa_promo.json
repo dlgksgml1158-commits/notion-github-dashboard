@@ -1,17 +1,8 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-20T07:27:18.852219+00:00",
+  "updatedAt": "2026-12-20T13:58:34.850771+00:00",
   "items": [
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "머렐",
-      "name": "(남성) 정글 트렉 뮬 - 블랙 / M26A1-MSL510",
-      "discountRate": 60,
-      "finalPrice": 63190,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260105/5867529/5867529_17682940397792_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5867529"
-    },
     {
       "section": "한정수량 선착순 특가",
       "brand": "클락스 오리지널스",
@@ -32,30 +23,21 @@
     },
     {
       "section": "한정수량 선착순 특가",
-      "brand": "취",
-      "name": "퍼퓸 밤 고체향수 4.6g(2종 택 1)",
-      "discountRate": 39,
-      "finalPrice": 15800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6321224/6321224_17771089087985_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6321224"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "멜릭서",
-      "name": "비건 립 트리트먼트",
-      "discountRate": 51,
-      "finalPrice": 11800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260323/6177348/6177348_17760554156421_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6177348"
-    },
-    {
-      "section": "한정수량 선착순 특가",
       "brand": "포츠포츠",
       "name": "24SS 드로우스트링 색 - 실버/DRAWSTRING SACK / SILVER",
       "discountRate": 30,
       "finalPrice": 76300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240604/4175689/4175689_17174832724223_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4175689"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "머렐",
+      "name": "(남성) 정글 트렉 뮬 - 블랙 / M26A1-MSL510",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260105/5867529/5867529_17682940397792_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5867529"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -77,6 +59,15 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "취",
+      "name": "퍼퓸 밤 고체향수 4.6g(2종 택 1)",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6321224/6321224_17771089087985_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6321224"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "크록스",
       "name": "스톰프 라인드 쇼티 부츠 - 블랙/블랙 / 210673-060",
       "discountRate": 0,
@@ -92,6 +83,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250219/4803461/4803461_17406458515539_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4803461"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "멜릭서",
+      "name": "비건 립 트리트먼트",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260323/6177348/6177348_17760554156421_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6177348"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -752,15 +752,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "커스텀어클락 우먼",
-      "name": "헤어리 더블 롱 코트 차콜 COWCT005CHARCOAL",
-      "discountRate": 45,
-      "finalPrice": 119360,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260902/7226891/7226891_17954123481565_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7226891"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "퍼지스캔",
       "name": "테디골덴 와이드 팬츠",
       "discountRate": 61,
@@ -848,15 +839,6 @@
       "finalPrice": 109000,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20260826/7173013/detail_7173013_17908578159173_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7173013"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "다슈",
-      "name": "[포차코 콜라보] 다슈 데일리 볼륨 에어리 헤어 픽서 200ml 기획세트 (+봉제 파우치 증정)",
-      "discountRate": 80,
-      "finalPrice": 5000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261022/7591412/7591412_17926553083355_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7591412"
     },
     {
       "section": "48시간 특가",
@@ -1001,6 +983,24 @@
       "finalPrice": 20800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260820/7112643/7112643_17871861219969_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7112643"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "트릴리온",
+      "name": "코듀로이 카라 데님 집업 워크 자켓_6color",
+      "discountRate": 33,
+      "finalPrice": 49990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6970704/6970704_17885027917839_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6970704"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "디미트리블랙",
+      "name": "© 모두의 SUPIMA® 코튼 니트_(헨리넥) 3COLOR",
+      "discountRate": 28,
+      "finalPrice": 39900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260909/7282189/7282189_17897090388279_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7282189"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
