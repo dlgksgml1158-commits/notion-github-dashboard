@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:03:12.424442+00:00",
+  "updatedAt": "2026-12-21T01:46:09.343037+00:00",
   "items": [
     {
       "promotionId": 19109,
@@ -27,6 +27,51 @@
       "to": "2026-12-30T02:00:00.000Z",
       "minPercent": 10,
       "recruitDeadline": "2026-12-23"
+    },
+    {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - [1회차] 72시간 특가",
+      "status": "READY",
+      "from": "2027-01-11T02:00:00.000Z",
+      "to": "2027-01-14T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": "2027-01-07"
+    },
+    {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - 파이널 하루특가",
+      "status": "READY",
+      "from": "2027-01-20T02:00:00.000Z",
+      "to": "2027-01-21T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": "2027-01-17"
+    },
+    {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - 오프닝 하루특가",
+      "status": "READY",
+      "from": "2027-01-11T02:00:00.000Z",
+      "to": "2027-01-12T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": "2027-01-07"
+    },
+    {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - [3회차] 96시간 특가",
+      "status": "READY",
+      "from": "2027-01-17T02:00:00.000Z",
+      "to": "2027-01-21T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": "2027-01-14"
+    },
+    {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - [2회차] 72시간 특가",
+      "status": "READY",
+      "from": "2027-01-14T02:00:00.000Z",
+      "to": "2027-01-17T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": "2027-01-11"
     },
     {
       "promotionId": 19103,
@@ -90,51 +135,6 @@
       "to": "2026-12-19T02:00:00.000Z",
       "minPercent": 10,
       "recruitDeadline": "2026-12-14"
-    },
-    {
-      "promotionId": 19028,
-      "name": "[글로벌] 뉴이어 캠페인 - 연말연시 특가_3회차",
-      "status": "READY",
-      "from": "2027-01-02T15:00:00.000Z",
-      "to": "2027-01-05T01:00:00.000Z",
-      "minPercent": 20,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 19028,
-      "name": "[글로벌] 뉴이어 캠페인 - 연말연시 특가_2회차",
-      "status": "READY",
-      "from": "2026-12-31T15:00:00.000Z",
-      "to": "2027-01-02T15:00:00.000Z",
-      "minPercent": 20,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 19028,
-      "name": "[글로벌] 뉴이어 캠페인 - 연말연시 특가_1회차",
-      "status": "READY",
-      "from": "2026-12-28T01:00:00.000Z",
-      "to": "2026-12-31T15:00:00.000Z",
-      "minPercent": 20,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 19028,
-      "name": "[글로벌] 뉴이어 캠페인 - 일반세일",
-      "status": "READY",
-      "from": "2026-12-28T01:00:00.000Z",
-      "to": "2027-01-05T01:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": null
-    },
-    {
-      "promotionId": 18955,
-      "name": "[글로벌] 12월 시부야 팝업 연계 캠페인 - 브랜드데이 5회차 (12/26 00:00~12/27 23:59)",
-      "status": "READY",
-      "from": "2026-12-25T15:00:00.000Z",
-      "to": "2026-12-27T15:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": null
     }
   ]
 }

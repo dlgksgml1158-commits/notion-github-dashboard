@@ -1,17 +1,8 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-20T22:02:29.803742+00:00",
+  "updatedAt": "2026-12-21T01:45:15.527594+00:00",
   "items": [
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드 우먼",
-      "name": "우먼즈 나일론 플랩 미니 백팩 [블랙]",
-      "discountRate": 50,
-      "finalPrice": 44950,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241223/4677944/4677944_17393268487594_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4677944"
-    },
     {
       "section": "한정수량 선착순 특가",
       "brand": "포츠포츠",
@@ -56,6 +47,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260311/6111410/6111410_17737095109023_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6111410"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드 우먼",
+      "name": "우먼즈 나일론 플랩 미니 백팩 [블랙]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20241223/4677944/4677944_17393268487594_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4677944"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -662,6 +662,15 @@
     },
     {
       "section": "48시간 특가",
+      "brand": "예일",
+      "name": "하트 라이트 다운_블랙",
+      "discountRate": 72,
+      "finalPrice": 43900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251104/5685469/5685469_17622524809336_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5685469"
+    },
+    {
+      "section": "48시간 특가",
       "brand": "마하그리드",
       "name": "HAIRY STRIPE KNIT SWEATER IVORY(MG2FFMK600A)",
       "discountRate": 38,
@@ -677,15 +686,6 @@
       "finalPrice": 32800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20230801/3439084/3439084_17177231930985_500.jpg",
       "productUrl": "https://www.musinsa.com/products/3439084"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "게스",
-      "name": "[ON] 1color 여성 BBK 기모 세미와이드 OQ4DE115",
-      "discountRate": 59,
-      "finalPrice": 48200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261007/7466871/7466871_17913350736337_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7466871"
     },
     {
       "section": "48시간 특가",
@@ -749,6 +749,15 @@
       "finalPrice": 329930,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261016/7543759/7543759_17931609994279_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7543759"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "커스텀어클락 우먼",
+      "name": "헤어리 더블 롱 코트 차콜 COWCT005CHARCOAL",
+      "discountRate": 45,
+      "finalPrice": 119360,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260902/7226891/7226891_17954123481565_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7226891"
     },
     {
       "section": "48시간 특가",
@@ -992,15 +1001,6 @@
       "finalPrice": 49990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260731/6970704/6970704_17885027917839_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6970704"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "디미트리블랙",
-      "name": "© 모두의 SUPIMA® 코튼 니트_(헨리넥) 3COLOR",
-      "discountRate": 28,
-      "finalPrice": 39900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260909/7282189/7282189_17897090388279_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7282189"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
@@ -1841,15 +1841,6 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "씨타",
-      "name": "Terry Leg Warmer Layered Pants_CTB598(Charcoal)",
-      "discountRate": 31,
-      "finalPrice": 61240,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261116/7805798/7805798_17950126318183_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7805798"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "미쏘",
       "name": "울혼방 벨티드 하프코트_MIWJHGCB01",
       "discountRate": 30,
@@ -1937,6 +1928,15 @@
       "finalPrice": 48600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7859511/7859511_17954113977242_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7859511"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "뉴욕웍스",
+      "name": "Embossed Rose Knit Long Muffler (2color)_Ivory",
+      "discountRate": 33,
+      "finalPrice": 23280,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20261118/7825235/detail_7825235_17969739732833_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7825235"
     }
   ]
 }
