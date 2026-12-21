@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-21T08:14:19.728190+00:00",
+  "updatedAt": "2026-12-21T18:29:18.753648+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -11,15 +11,6 @@
       "finalPrice": 21540,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250602/5162173/5162173_17610117203693_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5162173"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "아디다스",
-      "name": "바스켓볼 플리스 후디  - 블랙 / JX5597",
-      "discountRate": 60,
-      "finalPrice": 51190,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5658162/5658162_17617212010194_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5658162"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -65,6 +56,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260220/6037605/6037605_17721807290431_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6037605"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "아디다스",
+      "name": "바스켓볼 플리스 후디  - 블랙 / JX5597",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251029/5658162/5658162_17617212010194_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5658162"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -635,15 +635,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "다이닛",
-      "name": "REVERSIBLE LONG SHEARLING JACKET IN BLACK",
-      "discountRate": 77,
-      "finalPrice": 58800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261108/7737326/7737326_17950639073225_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7737326"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "테이크이지",
       "name": "[2PACK] 울 니트 가디건 레드 (+솔리드 크롭 티셔츠 증정)",
       "discountRate": 43,
@@ -677,15 +668,6 @@
       "finalPrice": 18200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261023/7598926/7598926_17929855028526_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7598926"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "커스텀어클락 우먼",
-      "name": "헤어리 더블 롱 코트 차콜 COWCT005CHARCOAL",
-      "discountRate": 45,
-      "finalPrice": 119360,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260902/7226891/7226891_17954123481565_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7226891"
     },
     {
       "section": "48시간 특가",
@@ -803,15 +785,6 @@
       "finalPrice": 28910,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7017055/7017055_17860317816556_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7017055"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "시그니처",
-      "name": "워시드 다트 커브드 카고 팬츠[차콜]",
-      "discountRate": 41,
-      "finalPrice": 38500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261008/7477581/7477581_17917857899402_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7477581"
     },
     {
       "section": "48시간 특가",
@@ -1028,6 +1001,33 @@
       "finalPrice": 39900,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20260914/7320424/detail_7320424_17895202046192_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7320424"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "필루미네이트",
+      "name": "필루미네이트X로맨틱무브 스웨이드 청키 로퍼-브라운",
+      "discountRate": 47,
+      "finalPrice": 99900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260122/5928326/5928326_17709593535118_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5928326"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "아메스 월드와이드",
+      "name": "WAVE PUFFER PADDING PURPLE",
+      "discountRate": 40,
+      "finalPrice": 95400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260923/7401200/7401200_17948789494885_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7401200"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "칙스",
+      "name": "슬림핏 골지 라운드 니트 멜란지",
+      "discountRate": 43,
+      "finalPrice": 27500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260114/5895173/5895173_17737320219469_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5895173"
     },
     {
       "section": "2026 무신사 뷰티 어워즈",
