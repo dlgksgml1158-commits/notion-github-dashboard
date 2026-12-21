@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:47:43.992756+00:00",
+  "updatedAt": "2026-12-21T08:16:50.913510+00:00",
   "items": [
     {
       "id": 6749,
@@ -20,6 +20,26 @@
       "expiredFrom": "20270105",
       "expiredTo": "20270111",
       "usedDate": "2027-01-05 00:00 ~ 2027-01-11 23:59"
+    },
+    {
+      "id": 6748,
+      "title": "[글로벌] 0101 주말특가20%",
+      "status": "모집 중",
+      "type": "PROMOTION",
+      "typeName": "상품 쿠폰",
+      "couponDcType": "P",
+      "couponDcPercent": 20,
+      "couponDcPrice": null,
+      "couponData": "20%",
+      "rangeFrom": "2026-12-21T12:00:00",
+      "rangeTo": "2026-12-30T23:49:00",
+      "rangeDate": "2026-12-21 12:00 ~ 2026-12-30 23:49",
+      "publishFrom": "202701011000",
+      "publishTo": "202701041000",
+      "publishDate": "2027-01-01 10:00 ~ 2027-01-04 10:00",
+      "expiredFrom": "20270101",
+      "expiredTo": "20270104",
+      "usedDate": "2027-01-01 00:00 ~ 2027-01-04 23:59"
     },
     {
       "id": 6739,
