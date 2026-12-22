@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21T18:30:13.802728+00:00",
+  "updatedAt": "2026-12-22T01:09:09.446015+00:00",
   "items": [
+    {
+      "promotionId": 19226,
+      "name": "OO시간 특가 모집 (1/4 - 1/11) - 48시간 특가 (1/6 - 1/8)",
+      "status": "READY",
+      "from": "2027-01-06T02:00:00.000Z",
+      "to": "2027-01-08T02:00:00.000Z",
+      "minPercent": 10,
+      "recruitDeadline": "2027-01-03"
+    },
+    {
+      "promotionId": 19226,
+      "name": "OO시간 특가 모집 (1/4 - 1/11) - 48시간 특가 (1/4 - 1/6)",
+      "status": "READY",
+      "from": "2027-01-04T02:00:00.000Z",
+      "to": "2027-01-06T02:00:00.000Z",
+      "minPercent": 10,
+      "recruitDeadline": "2026-12-30"
+    },
     {
       "promotionId": 19168,
       "name": "K-FAVORITES 2027 - 고할인 특가",
@@ -21,21 +39,21 @@
     },
     {
       "promotionId": 19109,
-      "name": "OO시간 특가 모집 (12/28 - 1/3) - 48시간 특가 (12/28 - 12/30)",
-      "status": "READY",
-      "from": "2026-12-28T02:00:00.000Z",
-      "to": "2026-12-30T02:00:00.000Z",
-      "minPercent": 10,
-      "recruitDeadline": "2026-12-23"
-    },
-    {
-      "promotionId": 19109,
       "name": "OO시간 특가 모집 (12/28 - 1/3) - 37시간 특가 (12/30 - 12/31)",
       "status": "READY",
       "from": "2026-12-30T02:00:00.000Z",
       "to": "2026-12-31T15:00:00.000Z",
       "minPercent": 10,
       "recruitDeadline": "2026-12-27"
+    },
+    {
+      "promotionId": 19109,
+      "name": "OO시간 특가 모집 (12/28 - 1/3) - 48시간 특가 (12/28 - 12/30)",
+      "status": "READY",
+      "from": "2026-12-28T02:00:00.000Z",
+      "to": "2026-12-30T02:00:00.000Z",
+      "minPercent": 10,
+      "recruitDeadline": "2026-12-23"
     },
     {
       "promotionId": 19109,
@@ -57,12 +75,12 @@
     },
     {
       "promotionId": 19103,
-      "name": "2027 클리어런스 빅세일 - 일반세일",
+      "name": "2027 클리어런스 빅세일 - [2회차] 72시간 특가",
       "status": "READY",
-      "from": "2027-01-11T01:30:00.000Z",
-      "to": "2027-01-21T02:00:00.000Z",
+      "from": "2027-01-14T02:00:00.000Z",
+      "to": "2027-01-17T02:00:00.000Z",
       "minPercent": null,
-      "recruitDeadline": null
+      "recruitDeadline": "2027-01-11"
     },
     {
       "promotionId": 19103,
@@ -72,15 +90,6 @@
       "to": "2027-01-14T02:00:00.000Z",
       "minPercent": null,
       "recruitDeadline": "2027-01-07"
-    },
-    {
-      "promotionId": 19103,
-      "name": "2027 클리어런스 빅세일 - [2회차] 72시간 특가",
-      "status": "READY",
-      "from": "2027-01-14T02:00:00.000Z",
-      "to": "2027-01-17T02:00:00.000Z",
-      "minPercent": null,
-      "recruitDeadline": "2027-01-11"
     },
     {
       "promotionId": 19103,
@@ -101,6 +110,15 @@
       "recruitDeadline": "2027-01-17"
     },
     {
+      "promotionId": 19103,
+      "name": "2027 클리어런스 빅세일 - 일반세일",
+      "status": "READY",
+      "from": "2027-01-11T01:30:00.000Z",
+      "to": "2027-01-21T02:00:00.000Z",
+      "minPercent": null,
+      "recruitDeadline": null
+    },
+    {
       "promotionId": 19102,
       "name": "27년 1월 뷰티위크 (파트너 세일 모집) - 뷰티위크 (파트너 세일 모집)",
       "status": "READY",
@@ -117,24 +135,6 @@
       "to": "2026-12-28T02:00:00.000Z",
       "minPercent": 10,
       "recruitDeadline": "2026-12-22"
-    },
-    {
-      "promotionId": 19099,
-      "name": "OO시간 특가 모집 (12/21 - 12/28) - 48시간 특가 (12/23 - 12/25)",
-      "status": "RECRUIT_END",
-      "from": "2026-12-23T02:00:00.000Z",
-      "to": "2026-12-25T02:00:00.000Z",
-      "minPercent": 10,
-      "recruitDeadline": "2026-12-20"
-    },
-    {
-      "promotionId": 19099,
-      "name": "OO시간 특가 모집 (12/21 - 12/28) - 48시간 특가 (12/21 - 12/23)",
-      "status": "RUNNING",
-      "from": "2026-12-21T02:00:00.000Z",
-      "to": "2026-12-23T02:00:00.000Z",
-      "minPercent": 10,
-      "recruitDeadline": "2026-12-17"
     }
   ]
 }
