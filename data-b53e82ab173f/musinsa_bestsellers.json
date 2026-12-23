@@ -1,47 +1,47 @@
 {
-  "updatedAt": "2026-12-22T21:47:51.670927+00:00",
-  "startDate": "2026-09-23",
-  "endDate": "2026-12-22",
+  "updatedAt": "2026-12-23T01:56:08.503823+00:00",
+  "startDate": "2026-09-24",
+  "endDate": "2026-12-23",
   "items": [
     {
       "rank": 1,
       "goodsNo": "3782367",
       "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
       "styleNo": "ELP60L018",
-      "qty": 264,
-      "salesAmt": 8287980
+      "qty": 263,
+      "salesAmt": 8250850
     },
     {
       "rank": 2,
       "goodsNo": "3635002",
       "name": "하이넥 라인 무스탕 자켓 (4Color)",
       "styleNo": "EKM31_EIM3233_EJM21",
-      "qty": 237,
-      "salesAmt": 28372540
+      "qty": 236,
+      "salesAmt": 28261590
     },
     {
       "rank": 3,
       "goodsNo": "3782368",
       "name": "[스트레이트] 데님 팬츠 (블랙)",
       "styleNo": "ELP61L018",
-      "qty": 66,
-      "salesAmt": 2158280
+      "qty": 64,
+      "salesAmt": 2084020
     },
     {
       "rank": 4,
-      "goodsNo": "5613204",
-      "name": "A-2 무스탕 봄버 자켓 [블랙]",
-      "styleNo": "EKM40U017",
-      "qty": 35,
-      "salesAmt": 3403940
-    },
-    {
-      "rank": 5,
       "goodsNo": "4379970",
       "name": "오버사이즈 발마칸코트 (블랙)",
       "styleNo": "EIO90S0M9",
       "qty": 35,
       "salesAmt": 2914110
+    },
+    {
+      "rank": 5,
+      "goodsNo": "5613204",
+      "name": "A-2 무스탕 봄버 자켓 [블랙]",
+      "styleNo": "EKM40U017",
+      "qty": 34,
+      "salesAmt": 3233510
     },
     {
       "rank": 6,
@@ -125,14 +125,6 @@
     },
     {
       "rank": 16,
-      "goodsNo": "3856208",
-      "name": "[리얼 레더] 카우 스웨이드 트러커 자켓 (브라운)",
-      "styleNo": "EKX31J018",
-      "qty": 15,
-      "salesAmt": 1997570
-    },
-    {
-      "rank": 17,
       "goodsNo": "4379856",
       "name": "핑거홀 울 라운드 니트 가디건 (5color)",
       "styleNo": "EIW5054",
@@ -140,7 +132,7 @@
       "salesAmt": 642910
     },
     {
-      "rank": 18,
+      "rank": 17,
       "goodsNo": "4379861",
       "name": "세미와이드 원 턱 코듀로이 팬츠 (2color)",
       "styleNo": "EIP0809",
@@ -148,7 +140,7 @@
       "salesAmt": 577280
     },
     {
-      "rank": 19,
+      "rank": 18,
       "goodsNo": "5357949",
       "name": "벨벳 플레어 데님 팬츠 [블랙]",
       "styleNo": "EKP03L019",
@@ -156,12 +148,20 @@
       "salesAmt": 868140
     },
     {
+      "rank": 19,
+      "goodsNo": "3856208",
+      "name": "[리얼 레더] 카우 스웨이드 트러커 자켓 (브라운)",
+      "styleNo": "EKX31J018",
+      "qty": 14,
+      "salesAmt": 1878400
+    },
+    {
       "rank": 20,
       "goodsNo": "5600174",
       "name": "[SET] 벨벳 크롭 트러커 플레어 데님 [2Color]",
       "styleNo": "EKJ0102_EKP0304",
-      "qty": 12,
-      "salesAmt": 1795590
+      "qty": 11,
+      "salesAmt": 1653890
     },
     {
       "rank": 21,
@@ -245,6 +245,16 @@
     }
   ],
   "byDate": {
+    "2026-12-22": [
+      {
+        "rank": 1,
+        "goodsNo": "5753482",
+        "name": "올데이 모크넥 니트 티셔츠 (6Color)",
+        "styleNo": "EGT3136",
+        "qty": 1,
+        "salesAmt": 10000
+      }
+    ],
     "2026-12-21": [
       {
         "rank": 1,
@@ -332,99 +342,11 @@
     "2026-12-19": [
       {
         "rank": 1,
-        "goodsNo": "3782367",
-        "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
-        "styleNo": "ELP60L018",
-        "qty": 5,
-        "salesAmt": 98750
-      },
-      {
-        "rank": 2,
         "goodsNo": "5753482",
         "name": "올데이 모크넥 니트 티셔츠 (6Color)",
         "styleNo": "EGT3136",
-        "qty": 4,
-        "salesAmt": 48000
-      },
-      {
-        "rank": 3,
-        "goodsNo": "3782368",
-        "name": "[스트레이트] 데님 팬츠 (블랙)",
-        "styleNo": "ELP61L018",
         "qty": 2,
-        "salesAmt": 39500
-      },
-      {
-        "rank": 4,
-        "goodsNo": "4379840",
-        "name": "컴포터블 하프 집업 스웨트셔츠 (4color)",
-        "styleNo": "EIT0104",
-        "qty": 1,
-        "salesAmt": 39600
-      },
-      {
-        "rank": 5,
-        "goodsNo": "4135048",
-        "name": "크롭 스트레이트 데님팬츠 (크림)",
-        "styleNo": "EHQ23L010",
-        "qty": 1,
-        "salesAmt": 30520
-      },
-      {
-        "rank": 6,
-        "goodsNo": "5150837",
-        "name": "[SET-UP] Wool Regular Fit Pants (Navy)",
-        "styleNo": "LJ301L0M2_MUSINSA",
-        "qty": 1,
-        "salesAmt": 129400
-      },
-      {
-        "rank": 7,
-        "goodsNo": "5357918",
-        "name": "[리얼 레더] 스웨이드 해링턴 재킷 [브라운]",
-        "styleNo": "EKX02L119",
-        "qty": 1,
-        "salesAmt": 187530
-      },
-      {
-        "rank": 8,
-        "goodsNo": "5150878",
-        "name": "Two-Tuck Wide Cotton Pants (White)",
-        "styleNo": "LJP14L2M2_MUSINSA",
-        "qty": 1,
-        "salesAmt": 112640
-      },
-      {
-        "rank": 9,
-        "goodsNo": "3782365",
-        "name": "[스트레이트] 데님 팬츠 (미디엄 블루)",
-        "styleNo": "EKP63L018",
-        "qty": 1,
-        "salesAmt": 19750
-      },
-      {
-        "rank": 10,
-        "goodsNo": "4379916",
-        "name": "[신세틱 레더] 오버핏 레트로 블루종 자켓 (블랙)",
-        "styleNo": "EJX92J018",
-        "qty": 1,
-        "salesAmt": 56110
-      },
-      {
-        "rank": 11,
-        "goodsNo": "4379856",
-        "name": "핑거홀 울 라운드 니트 가디건 (5color)",
-        "styleNo": "EIW5054",
-        "qty": 1,
-        "salesAmt": 34630
-      },
-      {
-        "rank": 12,
-        "goodsNo": "4175736",
-        "name": "[2PACK] 수피마 코튼 릴렉스드 긴팔 티셔츠 (3Color)",
-        "styleNo": "EHT3436_2PACK",
-        "qty": 1,
-        "salesAmt": 53910
+        "salesAmt": 24000
       }
     ],
     "2026-12-18": [
@@ -433,8 +355,8 @@
         "goodsNo": "3782367",
         "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
         "styleNo": "ELP60L018",
-        "qty": 4,
-        "salesAmt": 71100
+        "qty": 5,
+        "salesAmt": 90850
       },
       {
         "rank": 2,
@@ -6629,104 +6551,6 @@
         "styleNo": "EJW01L010",
         "qty": 1,
         "salesAmt": 56950
-      }
-    ],
-    "2026-09-23": [
-      {
-        "rank": 1,
-        "goodsNo": "3782368",
-        "name": "[스트레이트] 데님 팬츠 (블랙)",
-        "styleNo": "ELP61L018",
-        "qty": 2,
-        "salesAmt": 74260
-      },
-      {
-        "rank": 2,
-        "goodsNo": "6065810",
-        "name": "디스트레스드 플레어 데님 팬츠 [블루]",
-        "styleNo": "ELQ01L010",
-        "qty": 1,
-        "salesAmt": 70730
-      },
-      {
-        "rank": 3,
-        "goodsNo": "3635002",
-        "name": "하이넥 라인 무스탕 자켓 (4Color)",
-        "styleNo": "EKM31_EIM3233_EJM21",
-        "qty": 1,
-        "salesAmt": 110950
-      },
-      {
-        "rank": 4,
-        "goodsNo": "5613204",
-        "name": "A-2 무스탕 봄버 자켓 [블랙]",
-        "styleNo": "EKM40U017",
-        "qty": 1,
-        "salesAmt": 170430
-      },
-      {
-        "rank": 5,
-        "goodsNo": "3782367",
-        "name": "[스트레이트] 데님 팬츠 (워시드 블랙)",
-        "styleNo": "ELP60L018",
-        "qty": 1,
-        "salesAmt": 37130
-      },
-      {
-        "rank": 6,
-        "goodsNo": "4159890",
-        "name": "루즈 스트레이트 데님팬츠 (빈티지 라이트 블루)",
-        "styleNo": "EHQ35L010",
-        "qty": 1,
-        "salesAmt": 35700
-      },
-      {
-        "rank": 7,
-        "goodsNo": "4135056",
-        "name": "루즈 스트레이트 데님팬츠 (워시드 미디엄 블루)",
-        "styleNo": "EHQ32L010",
-        "qty": 1,
-        "salesAmt": 35700
-      },
-      {
-        "rank": 8,
-        "goodsNo": "4752860",
-        "name": "와이드 커브드 절개 데님 팬츠 (인디고)",
-        "styleNo": "EJP11L010",
-        "qty": 1,
-        "salesAmt": 45380
-      },
-      {
-        "rank": 9,
-        "goodsNo": "5600176",
-        "name": "[SET] 워시드 크롭 트러커 세미 플레어 데님 [2Color]",
-        "styleNo": "EKU0102_EKQ0102",
-        "qty": 1,
-        "salesAmt": 96570
-      },
-      {
-        "rank": 10,
-        "goodsNo": "4379751",
-        "name": "커넥트 핀턱 테이퍼드 슬랙스 (3color)",
-        "styleNo": "EIP2022",
-        "qty": 1,
-        "salesAmt": 33820
-      },
-      {
-        "rank": 11,
-        "goodsNo": "5600174",
-        "name": "[SET] 벨벳 크롭 트러커 플레어 데님 [2Color]",
-        "styleNo": "EKJ0102_EKP0304",
-        "qty": 1,
-        "salesAmt": 141700
-      },
-      {
-        "rank": 12,
-        "goodsNo": "3856208",
-        "name": "[리얼 레더] 카우 스웨이드 트러커 자켓 (브라운)",
-        "styleNo": "EKX31J018",
-        "qty": 1,
-        "salesAmt": 119170
       }
     ]
   }
