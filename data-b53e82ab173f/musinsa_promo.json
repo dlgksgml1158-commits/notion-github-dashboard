@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-23T08:08:33.025200+00:00",
+  "updatedAt": "2026-12-23T16:11:18.395279+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -56,15 +56,6 @@
       "finalPrice": 14990,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20251107/5698788/5698788_17627507679559_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5698788"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "클락스 오리지널스",
-      "name": "(남성) 왈라비 부츠 - 골든 탠 스웨이드 / 26181131",
-      "discountRate": 60,
-      "finalPrice": 103590,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250716/5251199/5251199_17527338561980_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5251199"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -128,6 +119,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260413/6302705/6302705_17894363564596_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6302705"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "클락스 오리지널스",
+      "name": "(남성) 왈라비 부츠 - 골든 탠 스웨이드 / 26181131",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250716/5251199/5251199_17527338561980_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5251199"
     },
     {
       "section": "48시간 특가",
@@ -311,15 +311,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "유희",
-      "name": "OFF-SHOULDER FUR TRIMMING CABLE KNIT_BLACK",
-      "discountRate": 71,
-      "finalPrice": 28980,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260826/7171436/7171436_17969582540713_500.png",
-      "productUrl": "https://www.musinsa.com/products/7171436"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "무신사 스탠다드 스포츠",
       "name": "유러피안 덕 에센셜 다운자켓 (2color)",
       "discountRate": 67,
@@ -344,15 +335,6 @@
       "finalPrice": 74150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260921/7381586/7381586_17901384879889_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7381586"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "게스",
-      "name": "[ON] 1color 남성 BLK 기모 세미와이드 NQ4DE112",
-      "discountRate": 58,
-      "finalPrice": 49900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261007/7466772/7466772_17913348205476_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7466772"
     },
     {
       "section": "48시간 특가",
@@ -407,15 +389,6 @@
       "finalPrice": 55500,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260119/5908751/5908751_17696559087986_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5908751"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "예일",
-      "name": "우먼즈 컴포트 울 라운드 니트_네이비",
-      "discountRate": 55,
-      "finalPrice": 22050,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240808/4309667/4309667_17255293254331_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4309667"
     },
     {
       "section": "48시간 특가",
@@ -1030,6 +1003,33 @@
       "productUrl": "https://www.musinsa.com/products/7590395"
     },
     {
+      "section": "48시간 특가",
+      "brand": "애습",
+      "name": "커브드 와이드 데님 - 중청",
+      "discountRate": 40,
+      "finalPrice": 59800,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20250827/5371284/detail_5371284_17768305654727_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5371284"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "수아레",
+      "name": "텐셀 린넨 크롭 셔츠 - 6 COLOR",
+      "discountRate": 37,
+      "finalPrice": 36950,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260407/6270421/6270421_17851288293269_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6270421"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "레이디 볼륨",
+      "name": "알파카 울 블렌드 크루넥 스웨터_그레이",
+      "discountRate": 52,
+      "finalPrice": 37290,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20241024/4551315/4551315_17935970778303_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4551315"
+    },
+    {
       "section": "2026 무신사 뷰티 어워즈",
       "brand": "우르오스",
       "name": "스킨 워시  500ml x 2개",
@@ -1240,8 +1240,8 @@
       "section": "2026 무신사 뷰티 어워즈",
       "brand": "캔메이크",
       "name": "캔메이크 크리미 터치 라이너 11종 택 1",
-      "discountRate": 37,
-      "finalPrice": 8250,
+      "discountRate": 28,
+      "finalPrice": 9300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260403/6254648/6254648_17969728785836_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6254648"
     },
@@ -2102,15 +2102,6 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "오얼즈",
-      "name": "Shearling Fur Vest - Ivory",
-      "discountRate": 28,
-      "finalPrice": 192960,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261119/7850579/7850579_17951660523014_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7850579"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "비터셀즈",
       "name": "홀리데이 쉬피 스웨터-옐로우",
       "discountRate": 34,
@@ -2252,6 +2243,15 @@
       "finalPrice": 67200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260918/7365920/7365920_17945471267488_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7365920"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "포레스트핏",
+      "name": "우먼 커브드 벌룬핏 절개 기모 스웨트 팬츠 (코코아) FRP26013CC",
+      "discountRate": 19,
+      "finalPrice": 24780,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261127/7905433/7905433_17957586108063_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7905433"
     }
   ]
 }
