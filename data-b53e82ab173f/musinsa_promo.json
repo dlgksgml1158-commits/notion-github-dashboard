@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-25T09:44:42.915229+00:00",
+  "updatedAt": "2026-12-25T16:58:05.380631+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -14,30 +14,12 @@
     },
     {
       "section": "한정수량 선착순 특가",
-      "brand": "오클리",
-      "name": "(공용) 이온 쉬프트 - 피치 블랙 / FOF100704021",
-      "discountRate": 60,
-      "finalPrice": 97790,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260213/6022033/6022033_17720069866383_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6022033"
-    },
-    {
-      "section": "한정수량 선착순 특가",
       "brand": "데싱디바",
       "name": "데싱디바 매직프레스 스텔라 글로우(아몬드) 네일팁",
       "discountRate": 20,
       "finalPrice": 11040,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260416/6324871/6324871_17769323723640_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6324871"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "헤비메이크업",
-      "name": "언더톤 플럼핏 립 펜슬 4 colors 택1",
-      "discountRate": 60,
-      "finalPrice": 6400,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6233801/6233801_17768251754821_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6233801"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -95,6 +77,15 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "오클리",
+      "name": "(공용) 이온 쉬프트 - 피치 블랙 / FOF100704021",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260213/6022033/6022033_17720069866383_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6022033"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "미즈노",
       "name": "(공용) 웨이브 라이더 10 - 화이트:실버:서프 더 웹 / D1GA210406",
       "discountRate": 0,
@@ -119,6 +110,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250827/5369578/5369578_17564504752669_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5369578"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "헤비메이크업",
+      "name": "언더톤 플럼핏 립 펜슬 4 colors 택1",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260401/6233801/6233801_17768251754821_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6233801"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -272,15 +272,6 @@
       "finalPrice": 33150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7021033/7021033_17957517547459_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7021033"
-    },
-    {
-      "section": "72시간 특가",
-      "brand": "퍼지스캔",
-      "name": "베어골덴 와이드 팬츠",
-      "discountRate": 59,
-      "finalPrice": 9860,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251218/5838788/5838788_17684364039960_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5838788"
     },
     {
       "section": "72시간 특가",
@@ -1037,6 +1028,15 @@
       "finalPrice": 37200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250218/4798431/4798431_17398485985913_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4798431"
+    },
+    {
+      "section": "72시간 특가",
+      "brand": "레테르코모",
+      "name": "마일드 브러쉬 체크 셔츠 스카이블루",
+      "discountRate": 61,
+      "finalPrice": 25900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260305/6086964/6086964_17726958551213_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6086964"
     },
     {
       "section": "킥스위크",
