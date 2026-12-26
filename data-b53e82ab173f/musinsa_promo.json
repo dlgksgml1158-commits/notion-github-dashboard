@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-26T08:13:10.784827+00:00",
+  "updatedAt": "2026-12-26T15:27:09.942192+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -968,15 +968,6 @@
     },
     {
       "section": "72시간 특가",
-      "brand": "언탭트 스튜디오",
-      "name": "심볼 트랙 럭비카라 오버핏 맨투맨 스웻 티셔츠 3Color",
-      "discountRate": 45,
-      "finalPrice": 31280,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250205/4759885/4759885_17399410449404_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4759885"
-    },
-    {
-      "section": "72시간 특가",
       "brand": "토피",
       "name": "와이드 데님 팬츠 (LIGHT BLUE)",
       "discountRate": 32,
@@ -1028,6 +1019,15 @@
       "finalPrice": 25900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260305/6086964/6086964_17726958551213_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6086964"
+    },
+    {
+      "section": "72시간 특가",
+      "brand": "시그니처",
+      "name": "[겨울기획]소프트 헤비 코듀로이 원턱 밴딩 팬츠[다크블루]",
+      "discountRate": 60,
+      "finalPrice": 23990,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20231107/3690588/3690588_17909255454338_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3690588"
     },
     {
       "section": "킥스위크",
@@ -2023,8 +2023,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "헤어리 더블버튼 가디건자켓 [블랙]",
-      "discountRate": 32,
-      "finalPrice": 66830,
+      "discountRate": 47,
+      "finalPrice": 51980,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927752/7927752_17972329724052_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7927752"
     },
@@ -2149,8 +2149,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "하이넥 벨티드 더블 숏자켓 [블랙]",
-      "discountRate": 32,
-      "finalPrice": 93830,
+      "discountRate": 47,
+      "finalPrice": 72980,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927728/7927728_17968893593989_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7927728"
     },
@@ -2248,8 +2248,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "플리스 조거 팬츠 [민트]",
-      "discountRate": 32,
-      "finalPrice": 46580,
+      "discountRate": 47,
+      "finalPrice": 36230,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7928229/7928229_17968879634517_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7928229"
     },
