@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-27T10:52:51.169788+00:00",
+  "updatedAt": "2026-12-27T17:13:38.408710+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -29,15 +29,6 @@
       "finalPrice": 44950,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240517/4138967/4138967_17306901768016_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4138967"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "헤이네이처",
-      "name": "어성초 스킨 150ml",
-      "discountRate": 50,
-      "finalPrice": 12500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260312/6123178/6123178_17732961775829_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6123178"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -110,6 +101,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250813/5319920/5319920_17575750060374_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5319920"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "헤이네이처",
+      "name": "어성초 스킨 150ml",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260312/6123178/6123178_17732961775829_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6123178"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -268,8 +268,8 @@
       "section": "72시간 특가",
       "brand": "프로젝트 웨이브",
       "name": "Serum V Neck T Shirts (6color)",
-      "discountRate": 36,
-      "finalPrice": 33150,
+      "discountRate": 24,
+      "finalPrice": 39780,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7021033/7021033_17957517547459_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7021033"
     },
@@ -313,8 +313,8 @@
       "section": "72시간 특가",
       "brand": "하이네",
       "name": "Nomad . 노마드 쇼퍼백 차콜",
-      "discountRate": 28,
-      "finalPrice": 78210,
+      "discountRate": 20,
+      "finalPrice": 86900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261012/7494187/7494187_17967866975451_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7494187"
     },
@@ -335,15 +335,6 @@
       "finalPrice": 49770,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7643563/7643563_17936960531653_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7643563"
-    },
-    {
-      "section": "72시간 특가",
-      "brand": "키뮤어",
-      "name": "커브드 오버핏 빅카라 집업 (피그먼트 ver.)_네이비",
-      "discountRate": 70,
-      "finalPrice": 23710,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240806/4301494/4301494_17235982656137_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4301494"
     },
     {
       "section": "72시간 특가",
@@ -394,8 +385,8 @@
       "section": "72시간 특가",
       "brand": "아수라",
       "name": "AUTHENTIC TRENCH LEATHER JACKET (BLACK)",
-      "discountRate": 40,
-      "finalPrice": 131400,
+      "discountRate": 36,
+      "finalPrice": 140160,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7074311/7074311_17899824509345_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7074311"
     },
@@ -565,8 +556,8 @@
       "section": "72시간 특가",
       "brand": "제너럴아이디어",
       "name": "원 턱 기모 스웻 팬츠 [CREAM] / GF8LPT517",
-      "discountRate": 41,
-      "finalPrice": 33480,
+      "discountRate": 43,
+      "finalPrice": 32480,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260928/7410126/7410126_17905925749685_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7410126"
     },
@@ -842,6 +833,15 @@
     },
     {
       "section": "72시간 특가",
+      "brand": "아테즈",
+      "name": "융털 코듀로이 와이드 밴딩 팬츠 [차콜]",
+      "discountRate": 52,
+      "finalPrice": 15900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250915/5459730/5459730_17949613958697_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5459730"
+    },
+    {
+      "section": "72시간 특가",
       "brand": "기철",
       "name": "BALLOON FIT DENIM PANTS (BROWN TIN WASHED)",
       "discountRate": 67,
@@ -959,6 +959,15 @@
     },
     {
       "section": "72시간 특가",
+      "brand": "언탭트 스튜디오",
+      "name": "심볼 트랙 럭비카라 오버핏 맨투맨 스웻 티셔츠 3Color",
+      "discountRate": 45,
+      "finalPrice": 31280,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250205/4759885/4759885_17399410449404_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4759885"
+    },
+    {
+      "section": "72시간 특가",
       "brand": "토피",
       "name": "와이드 데님 팬츠 (LIGHT BLUE)",
       "discountRate": 32,
@@ -1028,15 +1037,6 @@
       "finalPrice": 32000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20230904/3525312/3525312_17582467484209_500.jpg",
       "productUrl": "https://www.musinsa.com/products/3525312"
-    },
-    {
-      "section": "72시간 특가",
-      "brand": "엑스컨테이너",
-      "name": "립스탑 후디드 패딩 점퍼 (BLACK)",
-      "discountRate": 62,
-      "finalPrice": 49020,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250826/5362283/5362283_17580039595910_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5362283"
     },
     {
       "section": "킥스위크",
@@ -1582,8 +1582,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "벨 케이프 코트 크림",
-      "discountRate": 35,
-      "finalPrice": 140800,
+      "discountRate": 27,
+      "finalPrice": 158400,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336593/7336593_17921164152164_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336593"
     },
@@ -1600,8 +1600,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "카울 레이스 롱슬리브 베이지",
-      "discountRate": 35,
-      "finalPrice": 54400,
+      "discountRate": 27,
+      "finalPrice": 61200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336037/7336037_17908395078342_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336037"
     },
@@ -1609,8 +1609,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "리버시블 무스탕 하프 코트 베이지",
-      "discountRate": 37,
-      "finalPrice": 177600,
+      "discountRate": 29,
+      "finalPrice": 199800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336288/7336288_17914218100964_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336288"
     },
@@ -1627,8 +1627,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "리버시블 무스탕 하프 코트 블랙",
-      "discountRate": 37,
-      "finalPrice": 177600,
+      "discountRate": 29,
+      "finalPrice": 199800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336290/7336290_17918565838344_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336290"
     },
@@ -1636,8 +1636,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "홀터 드레이프 탑 핑크",
-      "discountRate": 33,
-      "finalPrice": 51200,
+      "discountRate": 24,
+      "finalPrice": 57600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7994193/7994193_17974783587412_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994193"
     },
@@ -1645,8 +1645,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "벨 케이프 코트 블랙",
-      "discountRate": 35,
-      "finalPrice": 140800,
+      "discountRate": 27,
+      "finalPrice": 158400,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336600/7336600_17921162321651_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336600"
     },
@@ -1672,8 +1672,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "레이스업 브이넥 니트 그레이",
-      "discountRate": 35,
-      "finalPrice": 78400,
+      "discountRate": 27,
+      "finalPrice": 88200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7020629/7020629_17885077743628_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7020629"
     },
@@ -1681,8 +1681,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "레이스업 브이넥 니트 핑크",
-      "discountRate": 35,
-      "finalPrice": 78400,
+      "discountRate": 27,
+      "finalPrice": 88200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7020634/7020634_17885073721553_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7020634"
     },
@@ -1690,8 +1690,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "퓨어 보우 오프숄더 니트 아이보리",
-      "discountRate": 32,
-      "finalPrice": 73600,
+      "discountRate": 23,
+      "finalPrice": 82800,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20261209/7994488/detail_7994488_17974748149451_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994488"
     },
@@ -1699,8 +1699,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "레이스 캐미 오프숄더 맨투맨 그레이",
-      "discountRate": 31,
-      "finalPrice": 67200,
+      "discountRate": 23,
+      "finalPrice": 75600,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20261209/7994460/detail_7994460_17974750040001_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994460"
     },
@@ -1708,8 +1708,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "컷아웃 핫픽스 후드 집업 핑크",
-      "discountRate": 31,
-      "finalPrice": 60800,
+      "discountRate": 22,
+      "finalPrice": 68400,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7994581/7994581_17974742739015_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994581"
     },
@@ -1717,8 +1717,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "컷아웃 핫픽스 후드 집업 블랙",
-      "discountRate": 31,
-      "finalPrice": 60800,
+      "discountRate": 22,
+      "finalPrice": 68400,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20261209/7994576/detail_7994576_17974777448591_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994576"
     },
@@ -1726,8 +1726,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "핫픽스 레터링 부츠컷 팬츠 핑크",
-      "discountRate": 32,
-      "finalPrice": 56000,
+      "discountRate": 23,
+      "finalPrice": 63000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7994154/7994154_17974757429462_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994154"
     },
@@ -1744,8 +1744,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "홀터 드레이프 탑 블랙",
-      "discountRate": 33,
-      "finalPrice": 51200,
+      "discountRate": 24,
+      "finalPrice": 57600,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7994185/7994185_17974752640091_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994185"
     },
@@ -1753,8 +1753,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "홀터 드레이프 탑 라이트 그레이",
-      "discountRate": 33,
-      "finalPrice": 51200,
+      "discountRate": 24,
+      "finalPrice": 57600,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20261209/7994189/detail_7994189_17974751866116_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994189"
     },
@@ -1762,8 +1762,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "카울 레이스 롱슬리브 화이트",
-      "discountRate": 35,
-      "finalPrice": 54400,
+      "discountRate": 27,
+      "finalPrice": 61200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336036/7336036_17908397058286_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336036"
     },
@@ -1780,8 +1780,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "벨 케이프 코트 차콜",
-      "discountRate": 37,
-      "finalPrice": 137600,
+      "discountRate": 29,
+      "finalPrice": 154800,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336598/7336598_17921162965775_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336598"
     },
@@ -1789,8 +1789,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "레터 핫픽스 에코백 레오파드",
-      "discountRate": 32,
-      "finalPrice": 54400,
+      "discountRate": 24,
+      "finalPrice": 61200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7994081/7994081_17974778457952_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994081"
     },
@@ -1798,8 +1798,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "퓨어 보우 오프숄더 니트 그레이",
-      "discountRate": 32,
-      "finalPrice": 73600,
+      "discountRate": 23,
+      "finalPrice": 82800,
       "imgUrl": "https://image.msscdn.net/images/prd_img/20261209/7994487/detail_7994487_17974748648513_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7994487"
     },
@@ -1816,8 +1816,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "카울 레이스 롱슬리브 블랙",
-      "discountRate": 35,
-      "finalPrice": 54400,
+      "discountRate": 27,
+      "finalPrice": 61200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260915/7336035/7336035_17908395656098_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7336035"
     },
@@ -1834,8 +1834,8 @@
       "section": "쿠폰으로 만나는\n우먼 인기 브랜드",
       "brand": "일리고",
       "name": "레이스업 브이넥 니트 아이보리",
-      "discountRate": 35,
-      "finalPrice": 78400,
+      "discountRate": 27,
+      "finalPrice": 88200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260807/7020631/7020631_17885076141013_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7020631"
     },
@@ -2050,8 +2050,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "헤어리 더블버튼 가디건자켓 [블랙]",
-      "discountRate": 47,
-      "finalPrice": 51980,
+      "discountRate": 32,
+      "finalPrice": 66830,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927752/7927752_17972329724052_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7927752"
     },
@@ -2099,15 +2099,6 @@
       "finalPrice": 12770,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261207/7968809/7968809_17966039118329_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7968809"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "론론",
-      "name": "BASIC SPAN MAXI SKIRT BLACK",
-      "discountRate": 40,
-      "finalPrice": 39600,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261126/7895454/7895454_17956730955209_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7895454"
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
@@ -2176,8 +2167,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "하이넥 벨티드 더블 숏자켓 [블랙]",
-      "discountRate": 47,
-      "finalPrice": 72980,
+      "discountRate": 32,
+      "finalPrice": 93830,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927728/7927728_17968893593989_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7927728"
     },
@@ -2248,8 +2239,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "아워호프",
       "name": "V넥 아가일 니트 - Charcoal",
-      "discountRate": 30,
-      "finalPrice": 52100,
+      "discountRate": 28,
+      "finalPrice": 53280,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261207/7972646/7972646_17967188863214_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7972646"
     },
@@ -2275,8 +2266,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "더그린랩",
       "name": "플리스 조거 팬츠 [민트]",
-      "discountRate": 47,
-      "finalPrice": 36230,
+      "discountRate": 32,
+      "finalPrice": 46580,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7928229/7928229_17968879634517_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7928229"
     },
@@ -2311,10 +2302,19 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "무센트",
       "name": "디아고 폴딩 맥시 스커트 (2컬러)",
-      "discountRate": 41,
-      "finalPrice": 35180,
+      "discountRate": 37,
+      "finalPrice": 37520,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7995158/7995158_17973173979717_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7995158"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "어패럴아카이브",
+      "name": "Romy wool double maxi coat - Ivory",
+      "discountRate": 37,
+      "finalPrice": 180810,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261203/7949155/7949155_17963728013436_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7949155"
     }
   ]
 }
