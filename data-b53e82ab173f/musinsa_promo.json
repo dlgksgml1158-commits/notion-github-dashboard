@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-27T21:45:36.319618+00:00",
+  "updatedAt": "2026-12-28T01:52:33.947789+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가",
@@ -347,6 +347,15 @@
     },
     {
       "section": "72시간 특가",
+      "brand": "키코지",
+      "name": "Solid Fleece Beanie_Black",
+      "discountRate": 40,
+      "finalPrice": 29160,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261125/7884880/7884880_17957612171507_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7884880"
+    },
+    {
+      "section": "72시간 특가",
       "brand": "가까이 유니언즈",
       "name": "크로스 절개 피그먼트 맨투맨 브라운",
       "discountRate": 50,
@@ -380,15 +389,6 @@
       "finalPrice": 35900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260512/6461356/6461356_17816594988271_500.png",
       "productUrl": "https://www.musinsa.com/products/6461356"
-    },
-    {
-      "section": "72시간 특가",
-      "brand": "아수라",
-      "name": "AUTHENTIC TRENCH LEATHER JACKET (BLACK)",
-      "discountRate": 36,
-      "finalPrice": 140160,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260813/7074311/7074311_17899824509345_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7074311"
     },
     {
       "section": "72시간 특가",
@@ -2059,8 +2059,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "누아트 스튜디오",
       "name": "헤이븐 스포츠 후드 바라클라바_2colors",
-      "discountRate": 40,
-      "finalPrice": 9910,
+      "discountRate": 52,
+      "finalPrice": 7920,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20251112/5723234/5723234_17636895898292_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5723234"
     },
@@ -2149,8 +2149,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "누아트 스튜디오",
       "name": "세미 와이드 스웨트 팬츠 3colors",
-      "discountRate": 50,
-      "finalPrice": 18900,
+      "discountRate": 28,
+      "finalPrice": 27000,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260818/7094631/7094631_17979169855955_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7094631"
     },
