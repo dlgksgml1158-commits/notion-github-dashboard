@@ -1,17 +1,8 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-29T11:54:16.051560+00:00",
+  "updatedAt": "2026-12-29T19:28:57.965864+00:00",
   "items": [
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "클락스 오리지널스",
-      "name": "(여성) 왈라비 - 블랙 스웨이드 / 26155522",
-      "discountRate": 35,
-      "finalPrice": 161590,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250616/5188353/5188353_17503788239410_500.png",
-      "productUrl": "https://www.musinsa.com/products/5188353"
-    },
     {
       "section": "한정수량 선착순 특가",
       "brand": "무신사 스탠다드 우먼",
@@ -101,6 +92,15 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260417/6333825/6333825_17767505391681_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6333825"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "클락스 오리지널스",
+      "name": "(여성) 왈라비 - 블랙 스웨이드 / 26155522",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250616/5188353/5188353_17503788239410_500.png",
+      "productUrl": "https://www.musinsa.com/products/5188353"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -389,15 +389,6 @@
       "finalPrice": 33280,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260730/6961099/6961099_17860944511994_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6961099"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "스탠다드에러",
-      "name": "[사계절or기모] 87-STAN272 원턱 와이드 루즈핏 스웻팬츠 (3color)",
-      "discountRate": 66,
-      "finalPrice": 15900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7045770/7045770_17872790796600_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7045770"
     },
     {
       "section": "48시간 특가",
@@ -1037,6 +1028,15 @@
       "finalPrice": 52150,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20240820/4350256/4350256_17593804833918_500.jpg",
       "productUrl": "https://www.musinsa.com/products/4350256"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "고스트리퍼블릭",
+      "name": "커브드 절개 벌룬 스웨트팬츠 4Color GLP-655",
+      "discountRate": 40,
+      "finalPrice": 29900,
+      "imgUrl": "https://image.msscdn.net/images/prd_img/20260901/7213383/detail_7213383_17973078443914_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7213383"
     },
     {
       "section": "킥스위크",
@@ -1744,8 +1744,8 @@
       "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "무센트",
       "name": "디아고 폴딩 맥시 스커트 (2컬러)",
-      "discountRate": 37,
-      "finalPrice": 37520,
+      "discountRate": 45,
+      "finalPrice": 32830,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7995158/7995158_17973173979717_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7995158"
     },
