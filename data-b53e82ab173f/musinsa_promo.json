@@ -1,17 +1,8 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2026-12-29T03:22:33.801296+00:00",
+  "updatedAt": "2026-12-29T11:54:16.051560+00:00",
   "items": [
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드",
-      "name": "포그 워시드 엑스트라 와이드 데님 팬츠 [워시드 블랙]",
-      "discountRate": 63,
-      "finalPrice": 21890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240208/3859523/3859523_17097947000798_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/3859523"
-    },
     {
       "section": "한정수량 선착순 특가",
       "brand": "클락스 오리지널스",
@@ -41,39 +32,12 @@
     },
     {
       "section": "한정수량 선착순 특가",
-      "brand": "카엘라",
-      "name": "락토 다마스크로즈 여성청결제 폼 150ml",
-      "discountRate": 61,
-      "finalPrice": 9630,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260402/6244663/6244663_17764041333021_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6244663"
-    },
-    {
-      "section": "한정수량 선착순 특가",
       "brand": "포레덤",
       "name": "비타민씨15 부스터 항산화 앰플",
       "discountRate": 56,
       "finalPrice": 30200,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260326/6204047/6204047_17749385325583_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6204047"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "오클리",
-      "name": "(공용) 틴칸 리믹스 캡 - 코코아 브라운 / FOS90049933U",
-      "discountRate": 39,
-      "finalPrice": 26090,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250814/5327114/5327114_17580756660738_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5327114"
-    },
-    {
-      "section": "한정수량 선착순 특가",
-      "brand": "무신사 스탠다드",
-      "name": "릴렉스드 CR 셔츠 [화이트]",
-      "discountRate": 65,
-      "finalPrice": 17590,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241219/4672700/4672700_17398588139630_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4672700"
     },
     {
       "section": "한정수량 선착순 특가",
@@ -113,6 +77,15 @@
     },
     {
       "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드",
+      "name": "포그 워시드 엑스트라 와이드 데님 팬츠 [워시드 블랙]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240208/3859523/3859523_17097947000798_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3859523"
+    },
+    {
+      "section": "한정수량 선착순 특가",
       "brand": "어그",
       "name": "[MEN] 플러프 글러브 - 블랙 / 101066BLK",
       "discountRate": 0,
@@ -137,6 +110,33 @@
       "finalPrice": 0,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20250910/5438013/5438013_17592819862635_500.jpg",
       "productUrl": "https://www.musinsa.com/products/5438013"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "카엘라",
+      "name": "락토 다마스크로즈 여성청결제 폼 150ml",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260402/6244663/6244663_17764041333021_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6244663"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "오클리",
+      "name": "(공용) 틴칸 리믹스 캡 - 코코아 브라운 / FOS90049933U",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250814/5327114/5327114_17580756660738_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5327114"
+    },
+    {
+      "section": "한정수량 선착순 특가",
+      "brand": "무신사 스탠다드",
+      "name": "릴렉스드 CR 셔츠 [화이트]",
+      "discountRate": 0,
+      "finalPrice": 0,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20241219/4672700/4672700_17398588139630_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4672700"
     },
     {
       "section": "48시간 특가",
@@ -187,8 +187,8 @@
       "section": "48시간 특가",
       "brand": "미나브",
       "name": "캐시미어 울 블랜드 헤링턴 자켓 [3COLOR]",
-      "discountRate": 40,
-      "finalPrice": 127200,
+      "discountRate": 41,
+      "finalPrice": 125180,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260831/7204994/7204994_17937682023009_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7204994"
     },
@@ -218,6 +218,15 @@
       "finalPrice": 49900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261103/7689752/7689752_17943847312237_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7689752"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "퍼지스캔",
+      "name": "베어골덴 와이드 팬츠",
+      "discountRate": 49,
+      "finalPrice": 12320,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251218/5838788/5838788_17684364039960_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5838788"
     },
     {
       "section": "48시간 특가",
@@ -320,24 +329,6 @@
     },
     {
       "section": "48시간 특가",
-      "brand": "위시드",
-      "name": "탈부착 후드 퍼 소매 밴딩 패딩 점퍼 (WIDDJP012)",
-      "discountRate": 78,
-      "finalPrice": 48950,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261209/7993810/7993810_17967962630358_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7993810"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "무신사 스탠다드",
-      "name": "[시티 레저] 브라이트 후디드 다운 숏 패딩 재킷 [머드 그레이]",
-      "discountRate": 50,
-      "finalPrice": 114890,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250701/5215558/5215558_17582688813830_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5215558"
-    },
-    {
-      "section": "48시간 특가",
       "brand": "메르시앤에스",
       "name": "캐시 울 클래식 오버사이즈 코트",
       "discountRate": 40,
@@ -407,15 +398,6 @@
       "finalPrice": 15900,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260811/7045770/7045770_17872790796600_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7045770"
-    },
-    {
-      "section": "48시간 특가",
-      "brand": "비바브라운",
-      "name": "85-VIVA042 유틸리티 글로시 후드 크롭 숏패딩 브라운",
-      "discountRate": 73,
-      "finalPrice": 29900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241029/4569088/4569088_17611036806905_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4569088"
     },
     {
       "section": "48시간 특가",
@@ -1039,6 +1021,24 @@
       "productUrl": "https://www.musinsa.com/products/5814475"
     },
     {
+      "section": "48시간 특가",
+      "brand": "슈퍼서브",
+      "name": "[크롭]하이넥 버튼 니트 가디건-브라운",
+      "discountRate": 56,
+      "finalPrice": 43900,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260812/7060725/7060725_17890019476844_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7060725"
+    },
+    {
+      "section": "48시간 특가",
+      "brand": "세컨모놀로그",
+      "name": "마운틴 미드 후드 패딩 파카 [BLACK]_SEJP006BLACK",
+      "discountRate": 65,
+      "finalPrice": 52150,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240820/4350256/4350256_17593804833918_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4350256"
+    },
+    {
       "section": "킥스위크",
       "brand": "스부",
       "name": "뱀프 플랫폼 - 도트 / SV-210",
@@ -1314,7 +1314,7 @@
       "name": "아토베리어365 크림 80ml 2개",
       "discountRate": 28,
       "finalPrice": 47520,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240326/3992824/3992824_17972227724152_500.jpg",
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/17e32d981c8abe58/images/goods_img/20240326/3992824/3992824_17972227724152_big.jpg",
       "productUrl": "https://www.musinsa.com/products/3992824"
     },
     {
@@ -1476,7 +1476,7 @@
       "name": "폴더블 쇼핑백 [블랙]",
       "discountRate": 38,
       "finalPrice": 4900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7645028/7645028_17943026535836_500.jpg",
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/9decedbcec7ce607/images/goods_img/20261028/7645028/7645028_17943026535836_big.jpg",
       "productUrl": "https://www.musinsa.com/products/7645028"
     },
     {
@@ -1494,7 +1494,7 @@
       "name": "여행 압축 파우치 라이트 S",
       "discountRate": 55,
       "finalPrice": 9900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261027/7631990/7631990_17930877304770_500.jpg",
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/01b1ffc943a7945c/images/goods_img/20261027/7631990/7631990_17930877304770_big.jpg",
       "productUrl": "https://www.musinsa.com/products/7631990"
     },
     {
@@ -1503,7 +1503,7 @@
       "name": "에어케어 공간탈취제 360g [포레스트]",
       "discountRate": 57,
       "finalPrice": 6900,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261028/7644979/7644979_17965401475375_500.png",
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/bc274b93d7a9dd03/images/goods_img/20261028/7644979/7644979_17965401475375_big.png",
       "productUrl": "https://www.musinsa.com/products/7644979"
     },
     {
@@ -1532,6 +1532,15 @@
       "finalPrice": 66830,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261201/7927752/7927752_17972329724052_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7927752"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "누아트 스튜디오",
+      "name": "헤이븐 스포츠 후드 바라클라바_2colors",
+      "discountRate": 40,
+      "finalPrice": 9910,
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/ac69c30f845b7744/images/goods_img/20251112/5723234/5723234_17636895898292_big.jpg",
+      "productUrl": "https://www.musinsa.com/products/5723234"
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
@@ -1602,7 +1611,7 @@
       "name": "Daily Color block Raglan Knit_CTK291(Dark Purple)",
       "discountRate": 38,
       "finalPrice": 54830,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17967819634897_500.jpg",
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261110/7751368/7751368_17985153332513_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7751368"
     },
     {
@@ -1658,15 +1667,6 @@
       "finalPrice": 141790,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261127/7908901/7908901_17975551524526_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7908901"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "에잇세컨즈",
-      "name": "[edition8] 퍼 트리밍 패디드 점퍼  브라운",
-      "discountRate": 48,
-      "finalPrice": 67920,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7984116/7984116_17967107865204_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7984116"
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
@@ -1733,15 +1733,6 @@
     },
     {
       "section": "쿠폰으로 만나는 인기 추천템",
-      "brand": "에잇세컨즈",
-      "name": "플라워 그래픽 테디플리스 점퍼  아이보리",
-      "discountRate": 72,
-      "finalPrice": 25420,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261208/7983944/7983944_17967099044404_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7983944"
-    },
-    {
-      "section": "쿠폰으로 만나는 인기 추천템",
       "brand": "마리끌레르",
       "name": "하트 아가일 가디건(MAGCKC01MRD)",
       "discountRate": 46,
@@ -1793,6 +1784,15 @@
       "finalPrice": 81730,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260713/6832518/6832518_17900604758147_500.jpg",
       "productUrl": "https://www.musinsa.com/products/6832518"
+    },
+    {
+      "section": "쿠폰으로 만나는 인기 추천템",
+      "brand": "미쏘",
+      "name": "포근 H라인 밴딩 롱스커트 RE WHGV10A_MIWWHH11QA",
+      "discountRate": 25,
+      "finalPrice": 37410,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261112/7779245/7779245_17957599030845_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7779245"
     }
   ]
 }
