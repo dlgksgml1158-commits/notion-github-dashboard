@@ -180,31 +180,5 @@
     },
     "public": true,
     "created_at": "2026-12-01T05:43:48Z"
-  },
-  {
-    "id": "28825157456",
-    "type": "PushEvent",
-    "actor": {
-      "id": 295408546,
-      "login": "dlgksgml1158-commits",
-      "display_login": "dlgksgml1158-commits",
-      "gravatar_id": "",
-      "url": "https://api.github.com/users/dlgksgml1158-commits",
-      "avatar_url": "https://avatars.githubusercontent.com/u/295408546?"
-    },
-    "repo": {
-      "id": 1309509498,
-      "name": "dlgksgml1158-commits/musinsa-fashion-dashboard",
-      "url": "https://api.github.com/repos/dlgksgml1158-commits/musinsa-fashion-dashboard"
-    },
-    "payload": {
-      "repository_id": 1309509498,
-      "push_id": 52598102479,
-      "ref": "refs/heads/main",
-      "head": "502cb18bb44de7a2c151d92bfcacdea8b58b9dd6",
-      "before": "722c19326fee27e27a544b7fb84de783ab856154"
-    },
-    "public": true,
-    "created_at": "2026-12-01T06:08:01Z"
   }
 ]
