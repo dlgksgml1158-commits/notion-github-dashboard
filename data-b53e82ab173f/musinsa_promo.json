@@ -1,7 +1,7 @@
 {
   "platform": "musinsa",
   "source": "https://api.musinsa.com/api2/hm/web/v3/pans/sale/modules?storeCode=musinsa",
-  "updatedAt": "2027-01-01T17:51:34.179648+00:00",
+  "updatedAt": "2027-01-01T23:05:28.024438+00:00",
   "items": [
     {
       "section": "한정수량 선착순 특가 마감",
@@ -227,15 +227,6 @@
       "finalPrice": 79140,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20261207/7971903/7971903_17969599257492_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7971903"
-    },
-    {
-      "section": "멤버스데이 72시간 특가",
-      "brand": "키뮤어",
-      "name": "[WOOL 80] 울 세미오버핏 발마칸 코트_샌드",
-      "discountRate": 60,
-      "finalPrice": 103600,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20241009/4499769/4499769_17295794685597_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4499769"
     },
     {
       "section": "멤버스데이 72시간 특가",
@@ -1021,6 +1012,15 @@
       "productUrl": "https://www.musinsa.com/products/5649052"
     },
     {
+      "section": "멤버스데이 72시간 특가",
+      "brand": "플레이스 스튜디오",
+      "name": "리버시블 스웨이드 오버핏 양털 무스탕 자켓 점퍼",
+      "discountRate": 70,
+      "finalPrice": 44700,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20221012/2853715/2853715_17540127179043_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/2853715"
+    },
+    {
       "section": "멤버스데이",
       "brand": "드로우핏",
       "name": "프리미어 퓨어 캐시미어 발마칸 코트 [BLACK]",
@@ -1028,42 +1028,6 @@
       "finalPrice": 246400,
       "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/638a09b8d53b5c33/images/goods_img/20210830/2098325/2098325_17920293143880_big.jpg",
       "productUrl": "https://www.musinsa.com/products/2098325"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "프리미어 퓨어 캐시미어 더블 코트 [BLACK]",
-      "discountRate": 20,
-      "finalPrice": 246400,
-      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/3d6f141b46968c6d/images/goods_img/20181019/885715/885715_17918567743004_big.jpg",
-      "productUrl": "https://www.musinsa.com/products/885715"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "오버사이즈 하프 집업 카라 울 니트 [5COLOR]",
-      "discountRate": 10,
-      "finalPrice": 68400,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20211111/2226767/2226767_17567973647519_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2226767"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "[패션플래닛X드로우핏] 워시드 크롭 옥스퍼드 셔츠 [5color]",
-      "discountRate": 10,
-      "finalPrice": 49500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250728/5275916/5275916_17564335238263_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5275916"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "오버사이즈 라인 무스탕 자켓 [BLACK]",
-      "discountRate": 20,
-      "finalPrice": 167200,
-      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/86381329329c5a91/images/prd_img/20240910/4424968/detail_4424968_17592953583264_big.jpg",
-      "productUrl": "https://www.musinsa.com/products/4424968"
     },
     {
       "section": "멤버스데이",
@@ -1086,6 +1050,15 @@
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
+      "name": "울 블렌드 카라 블루종 자켓 [M.CHARCOAL]",
+      "discountRate": 20,
+      "finalPrice": 155200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7312023/7312023_17912487468903_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7312023"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
       "name": "모크넥 니트 티셔츠 [9COLORS]",
       "discountRate": 20,
       "finalPrice": 24000,
@@ -1095,11 +1068,38 @@
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "프리미어 퓨어 울 발마칸 코트 [MELANGE TAUPE]",
+      "name": "[패션플래닛X드로우핏] 워시드 크롭 옥스퍼드 셔츠 [5color]",
+      "discountRate": 10,
+      "finalPrice": 49500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250728/5275916/5275916_17564335238263_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5275916"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "클라우드 에어 다운 점퍼 [BLACK]",
       "discountRate": 20,
-      "finalPrice": 246400,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20220928/2825493/2825493_17942037448183_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2825493"
+      "finalPrice": 168000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20231010/3614246/3614246_17939445131336_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3614246"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "프리미어 울 더블 맥시 랩 코트 [BLACK]",
+      "discountRate": 20,
+      "finalPrice": 231200,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7312162/7312162_17936907663469_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7312162"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "울 모크넥 하프 집업 니트 [4color]",
+      "discountRate": 10,
+      "finalPrice": 64800,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260810/7037192/7037192_17896104506369_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7037192"
     },
     {
       "section": "멤버스데이",
@@ -1113,6 +1113,33 @@
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
+      "name": "워셔블 모크넥 투웨이 집업 니트 [3color]",
+      "discountRate": 10,
+      "finalPrice": 66600,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260810/7036780/7036780_17942036180914_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7036780"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "베어론 퍼 후드 집업 자켓 [BLACK]",
+      "discountRate": 20,
+      "finalPrice": 86400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250929/5543100/5543100_17942024704723_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5543100"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "프리미어 퓨어 캐시미어 더블 코트 [MELANGE CHARCOAL]",
+      "discountRate": 20,
+      "finalPrice": 246400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20261007/7474957/7474957_17914458927579_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7474957"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
       "name": "프리미어 퓨어 캐시미어 히든 싱글 코트 [BLACK]",
       "discountRate": 20,
       "finalPrice": 222400,
@@ -1122,110 +1149,11 @@
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "소프트 울 크롭 라운드 니트 [7color]",
-      "discountRate": 10,
-      "finalPrice": 49500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250804/5290694/5290694_17878801647145_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5290694"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "프리미어 퓨어 캐시미어 발마칸 코트 [MELANGE CHARCOAL]",
+      "name": "오버사이즈 라인 무스탕 자켓 [BLACK]",
       "discountRate": 20,
-      "finalPrice": 246400,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261007/7474958/7474958_17914445668910_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7474958"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "컴포트 믹스 하프 집업 니트 [BLACK]",
-      "discountRate": 10,
-      "finalPrice": 64800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7311483/7311483_17955732696384_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7311483"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "모크넥 니트 티셔츠 SET",
-      "discountRate": 27,
-      "finalPrice": 43800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20210917/2139133/2139133_17939400052007_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2139133"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "어베인 울 크롭 니트 가디건 [MELANGE GREY]",
-      "discountRate": 10,
-      "finalPrice": 62100,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250107/4702387/4702387_17568575608324_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4702387"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "러셀 싱글 카우 레더 자켓 [BLACK]",
-      "discountRate": 20,
-      "finalPrice": 288000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260115/5899382/5899382_17697381955557_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5899382"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "어베인 울 크롭 니트 가디건 [BEIGE]",
-      "discountRate": 10,
-      "finalPrice": 62100,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250901/5384933/5384933_17567122560706_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5384933"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "워셔블 에센셜 브이넥 니트 [4color]",
-      "discountRate": 10,
-      "finalPrice": 49500,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260810/7036724/7036724_17918560685913_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7036724"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "테오 그레인 레더 크로스 토트백 [BLACK]",
-      "discountRate": 10,
-      "finalPrice": 69300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260803/6980845/6980845_17939443281159_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/6980845"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "어베인 울 크롭 니트 가디건 [RED]",
-      "discountRate": 10,
-      "finalPrice": 62100,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20250107/4702388/4702388_17742461733871_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4702388"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "오버사이즈 울 트렌치 코트 [BEIGE]",
-      "discountRate": 10,
-      "finalPrice": 189000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20180205/709189/709189_16917313543519_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/709189"
-    },
-    {
-      "section": "멤버스데이",
-      "brand": "드로우핏",
-      "name": "시에라 리브드 니트 머플러 [5color]",
-      "discountRate": 10,
-      "finalPrice": 29700,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251022/5627084/5627084_17611869550983_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5627084"
+      "finalPrice": 167200,
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/86381329329c5a91/images/prd_img/20240910/4424968/detail_4424968_17592953583264_big.jpg",
+      "productUrl": "https://www.musinsa.com/products/4424968"
     },
     {
       "section": "멤버스데이",
@@ -1239,56 +1167,128 @@
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "오버사이즈 스웨이드 라인 무스탕 자켓 [BLACK]",
+      "name": "프리미어 퓨어 캐시미어 더블 코트 [BLACK]",
       "discountRate": 20,
-      "finalPrice": 167200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20240910/4424970/4424970_17942027376234_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/4424970"
+      "finalPrice": 246400,
+      "imgUrl": "https://image.msscdn.net/thumbnails/badge/annual2026-v1/3d6f141b46968c6d/images/goods_img/20181019/885715/885715_17918567743004_big.jpg",
+      "productUrl": "https://www.musinsa.com/products/885715"
     },
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "울 블렌드 카라 블루종 자켓 [M.CHARCOAL]",
-      "discountRate": 20,
-      "finalPrice": 155200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260911/7312023/7312023_17912487468903_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7312023"
+      "name": "울 스너그 슬라이드 [BLACK]",
+      "discountRate": 10,
+      "finalPrice": 69300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20241002/4479883/4479883_17592961654021_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4479883"
     },
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "밴딩 와이드 슬랙스 [BLACK]",
-      "discountRate": 17,
-      "finalPrice": 49800,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20220316/2422238/2422238_17567927110795_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2422238"
+      "name": "울 실크 라운드 크롭 가디건 [3color]",
+      "discountRate": 10,
+      "finalPrice": 66600,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260115/5899764/5899764_17697378825732_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5899764"
     },
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "도브 울 트러커 크롭 자켓 [BLACK]",
-      "discountRate": 20,
-      "finalPrice": 145600,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20260115/5899191/5899191_17727859798655_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5899191"
+      "name": "오버사이즈 하프 집업 카라 울 니트 [5COLOR]",
+      "discountRate": 10,
+      "finalPrice": 68400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20211111/2226767/2226767_17567973647519_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/2226767"
     },
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "도브 울 미니멀 라인 자켓 [DARK BROWN]",
+      "name": "커브드 코튼 워싱 팬츠 [BLACK]",
+      "discountRate": 10,
+      "finalPrice": 59400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260803/6981283/6981283_17930647472073_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/6981283"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "[패션플래닛X드로우핏] 플리스 집업 자켓 [3color]",
+      "discountRate": 10,
+      "finalPrice": 76500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260921/7377110/7377110_17933257138170_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7377110"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "포트 워싱 코튼 탱커 자켓 [BLACK]",
       "discountRate": 20,
       "finalPrice": 139200,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20220124/2322837/2322837_17567968345236_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/2322837"
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260810/7034716/7034716_17918559500713_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/7034716"
     },
     {
       "section": "멤버스데이",
       "brand": "드로우핏",
-      "name": "시그니처 발마칸 덕 다운 파카 [KHAKI]",
+      "name": "울 헤어리 노르딕 라운드 가디건 [M.CHARCOAL]",
+      "discountRate": 10,
+      "finalPrice": 69300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250804/5290721/5290721_17567148277479_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5290721"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "콘트라스트 세미 와이드 워싱 데님 팬츠 [DARK BLUE]",
+      "discountRate": 10,
+      "finalPrice": 66600,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20240129/3830002/3830002_17568567336059_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3830002"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "호보 레더 크로스백 [BLACK]",
       "discountRate": 20,
-      "finalPrice": 224000,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20261015/7522669/7522669_17924814216718_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/7522669"
+      "finalPrice": 65600,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20230823/3489623/3489623_17629149197006_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/3489623"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "와이드 밴딩 치노 팬츠 [BEIGE]",
+      "discountRate": 10,
+      "finalPrice": 59400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20210909/2119984/2119984_17697407812830_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/2119984"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "투 턱 와이드 핀 스트라이프 슬랙스 [CHARCOAL]",
+      "discountRate": 10,
+      "finalPrice": 59400,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20250825/5358778/5358778_17764095446202_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5358778"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "라일 스트라이프 웨스턴 셔츠 [WHITE]",
+      "discountRate": 10,
+      "finalPrice": 49500,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20260121/5922192/5922192_17876224992575_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5922192"
+    },
+    {
+      "section": "멤버스데이",
+      "brand": "드로우핏",
+      "name": "미니멀 후론 후드 다운 자켓 [BLACK]",
+      "discountRate": 20,
+      "finalPrice": 168000,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20241002/4479890/4479890_17942023937086_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/4479890"
     },
     {
       "section": "오직 무신사 뷰티",
@@ -1320,20 +1320,20 @@
     {
       "section": "오직 무신사 뷰티",
       "brand": "에스트라",
-      "name": "아토베리어365 로션 150ml 3개",
-      "discountRate": 30,
-      "finalPrice": 69300,
-      "imgUrl": "https://image.msscdn.net/images/goods_img/20251103/5676852/5676852_17931513847493_500.jpg",
-      "productUrl": "https://www.musinsa.com/products/5676852"
-    },
-    {
-      "section": "오직 무신사 뷰티",
-      "brand": "에스트라",
       "name": "아토베리어365 하이드로 수딩크림 80ml X 3개",
       "discountRate": 30,
       "finalPrice": 69300,
       "imgUrl": "https://image.msscdn.net/images/goods_img/20260806/7009774/7009774_17920492649675_500.jpg",
       "productUrl": "https://www.musinsa.com/products/7009774"
+    },
+    {
+      "section": "오직 무신사 뷰티",
+      "brand": "에스트라",
+      "name": "아토베리어365 로션 150ml 3개",
+      "discountRate": 30,
+      "finalPrice": 69300,
+      "imgUrl": "https://image.msscdn.net/images/goods_img/20251103/5676852/5676852_17931513847493_500.jpg",
+      "productUrl": "https://www.musinsa.com/products/5676852"
     },
     {
       "section": "오직 무신사 뷰티",
